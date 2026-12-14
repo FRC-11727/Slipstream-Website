@@ -29,7 +29,7 @@ const nav = [
     items: [
       ['Who we are', 'about.html', 'Intro, vision and values'],
       ['Off-season events', 'events.html', 'Bordie, Girls Gen, Block Party'],
-      ['Our robots', 'robots.html', 'Venturi and Swervie'],
+      ['Our robots', 'robots.html', 'Venturi and Swerve Drive'],
       ['Team structure', 'team.html', 'Six subteams, one draft'],
       ['What is FIRST', 'first.html', 'The sport for the mind'],
     ],
@@ -51,7 +51,7 @@ const nav = [
     href: 'resources.html',
     items: [
       ['Documentation', 'resources.html', 'Binder, handbook, links'],
-      ['Brand guidelines', 'brand.html', 'Logo, colour and type'],
+      ['Brand guidelines', 'brand.html', 'Logo, color and type'],
     ],
   },
   { label: 'Join us', href: 'join.html' },
@@ -94,7 +94,7 @@ function header(current) {
 <div class="lap" aria-hidden="true"><i></i></div>
 <header class="header" data-header>
   <a class="brand" href="index.html" aria-label="SlipStream 11727 home">
-    <img src="img/brand/logo-color-dark.png" width="1200" height="658" alt="SlipStream">
+    <img src="img/brand/logo-color-dark-number.png" width="1200" height="750" alt="SlipStream 11727">
   </a>
   <nav class="nav" aria-label="Main"><ul>${nav.map(item).join('')}</ul></nav>
   <div class="header__end">
@@ -108,16 +108,16 @@ function header(current) {
   <div class="menu__foot">
     <a ${ext(links.donate)} class="btn btn--light"><span>Donate</span>${icon.out}</a>
     <a ${ext(links.instagram)} aria-label="Instagram">${icon.instagram}</a>
-    <a ${ext(links.youtube)} aria-label="YouTube">${icon.youtube}</a>
     <a href="mailto:${team.email}" aria-label="Email">${icon.mail}</a>
+    <a ${ext(links.youtube)} aria-label="YouTube">${icon.youtube}</a>
   </div>
 </div>`;
 }
 
-/** light: white footer (purple wind lines, colour logo for white backgrounds). */
+/** light: white footer (purple wind lines, color logo for white backgrounds). */
 function footer(light = false) {
   return `<footer class="footer${light ? ' footer--light' : ''}">
-  <canvas class="footer__flow" data-flow="${light ? 'light' : 'dark'}" data-no-bike aria-hidden="true"></canvas>
+  <canvas class="footer__flow" data-flow="${light ? 'light' : 'dark'}" data-no-bike data-clear=".footer__brand p, .footer__brand a, .footer__cols h3, .footer__cols a, .footer__word" aria-hidden="true"></canvas>
   <div class="footer__top">
     <div class="footer__brand">
       <img src="img/brand/logo-color-${light ? 'dark' : 'light'}-number.png" width="1200" height="752" alt="SlipStream 11727" loading="lazy">
@@ -130,8 +130,8 @@ function footer(light = false) {
         <h3>Connect</h3>
         <ul class="footer__social">
           <li><a ${ext(links.instagram)}>${icon.instagram}<span>Instagram</span></a></li>
-          <li><a ${ext(links.youtube)}>${icon.youtube}<span>YouTube</span></a></li>
           <li><a href="mailto:${team.email}">${icon.mail}<span>Email</span></a></li>
+          <li><a ${ext(links.youtube)}>${icon.youtube}<span>YouTube</span></a></li>
         </ul>
       </div>
       <div>
@@ -184,12 +184,12 @@ export function pageHero({ sector, title, lead, crumbs = [] }) {
 
 export function sectionHead({ label, title, light = false }) {
   return `<header class="shead${light ? ' shead--light' : ''}">
-  <p class="kicker${light ? ' kicker--light' : ''}">${label}</p>
+  ${label ? `<p class="kicker${light ? ' kicker--light' : ''}">${label}</p>` : ''}
   <h2 class="shead__title" data-split>${title}</h2>
 </header>`;
 }
 
-export function page({ slug, title, description, body, home = false, head = '', bodyClass = '', lightFooter = false }) {
+export function page({ slug, title, description, body, home = false, head = '', bodyClass = '', lightFooter = true }) {
   const full = home ? `SlipStream 11727 | FRC Team at North Creek High School` : `${title} | SlipStream 11727`;
   return `<!doctype html>
 <html lang="en">

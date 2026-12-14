@@ -7,6 +7,7 @@
 .hv__lead { line-height: 1.7; font-size: clamp(0.9rem, 0.84rem + 0.25vw, 1.04rem); max-width: 62ch; }
 .hv__cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
 /* "Sponsor us" on the hero: white with a purple outline, fills orange on hover like "Join the team" */
+.hA .btn--solid { --bg: var(--orange); --hover: var(--purple); }
 .hA .btn--line { --hover: var(--orange); }
 .hA .btn--line::after { background: #fff; }
 @keyframes hv-up { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: none; } }
@@ -26,7 +27,20 @@
 /* the carousel: photos stacked, the current one fades in (hero.mjs switches .is-on every 5s) */
 [data-carousel] img { position: absolute; inset: 0; opacity: 0; transition: opacity 1.1s var(--ease); }
 [data-carousel] img.is-on { opacity: 1; }
-.hA__dots { position: absolute; right: calc(var(--sl) + 14px); bottom: 14px; z-index: 2; display: flex; gap: 8px; }
+.hA__arrow {
+  position: absolute; bottom: 10px; z-index: 2;
+  display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid rgba(255, 255, 255, 0.3); border-radius: 12px;
+  background: rgba(255, 255, 255, 0.68); color: var(--purple); backdrop-filter: blur(10px);
+  box-shadow: 0 2px 6px rgba(22, 12, 56, 0.1); transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+.hA__arrow--prev { right: calc(var(--sl) + 56px); }
+.hA__arrow--next { right: calc(var(--sl) + 14px); }
+.hA__arrow .i { width: 20px; height: 20px; transform: rotate(-90deg); }
+.hA__arrow--prev .i { transform: rotate(90deg); }
+.hA__arrow:hover, .hA__arrow:focus-visible { background: rgba(255, 255, 255, 0.94); }
+.hA__arrow--prev:hover, .hA__arrow--prev:focus-visible { color: var(--orange-ink); border-color: var(--orange); }
+.hA__arrow--next:hover, .hA__arrow--next:focus-visible { color: var(--teal-ink); border-color: var(--teal); }
+.hA__dots { position: absolute; right: calc(var(--sl) + 106px); bottom: 25px; z-index: 2; display: flex; gap: 8px; }
 .hA__dots button { width: 26px; height: 6px; padding: 0; border: 0; background: rgba(255, 255, 255, 0.55); transform: skewX(-20deg); cursor: pointer; transition: background 0.3s, width 0.3s; }
 .hA__dots button:hover { background: #fff; }
 .hA__dots button[aria-current] { width: 40px; background: var(--orange); }
@@ -37,16 +51,17 @@
   padding: clamp(50px, 6.5vh, 76px) 0 clamp(26px, 3.6vh, 44px);
 }
 .hA__title { position: relative; z-index: 4; font: 900 clamp(1.9rem, min(3.5vw, 6vh), 3.8rem)/1.02 var(--display); text-transform: uppercase; letter-spacing: -0.01em; animation: hv-up 0.9s var(--ease) calc(var(--delay) + 0.45s) both; }
-.hA__title span { display: block; white-space: nowrap; font-size: clamp(1.1rem, 1.9vw, 2.3rem); line-height: 1.1; }
+.hA__title span { display: block; margin-left: 0.6em; transform: skewX(-12deg); transform-origin: left bottom; font-size: clamp(1.1rem, 1.9vw, 2.3rem); line-height: 1.1; }
 .hA__title em {
-  display: inline-block; font-style: normal; margin-top: 0.12em; padding: 0.06em 0.3em 0.1em 0.24em;
-  background: var(--purple); color: #fff; transform: skewX(-9deg); transform-origin: left bottom;
+  display: inline-block; font-style: normal; margin-top: 0.12em; padding: 0.06em 0.6em 0.1em 0.6em;
+  background: var(--teal); color: #fff; clip-path: polygon(0.21em 0, 100% 0, calc(100% - 0.21em) 100%, 0 100%);
 }
+.hA__title em img { display: block; transform: skewX(-12deg); height: 0.62em; width: auto; margin: 0.12em 0 0.08em; }
 .hA__copy { position: relative; z-index: 4; padding: 10px 0 4px 18px; animation: hv-up 0.9s var(--ease) calc(var(--delay) + 0.6s) both; }
 .hv-band { position: relative; z-index: 4; background: var(--orange); color: #fff; overflow: hidden; white-space: nowrap; }
-.hv-band__run { display: inline-flex; align-items: center; padding: 15px 0; animation: marquee 48s linear infinite; }
+.hv-band__run { display: inline-flex; align-items: center; padding: 9px 0; animation: marquee 48s linear infinite; }
 .hv-band span { font: 700 0.76rem/1 var(--display); letter-spacing: 0.22em; text-transform: uppercase; padding-inline: 26px; }
-.hv-band i { width: 24px; height: 14px; color: var(--purple-night); background: var(--checker) 0 0 / 7px 7px; }
+.hv-band i { width: 42px; height: 28px; background: url(../img/brand/flags.svg) center / contain no-repeat; }
 
 /* the home page header is solid white from the top instead of see-through over the hero */
 .hero-home .header, .hero-home .header.is-top { background: #fff; border-color: var(--line); backdrop-filter: none; }
@@ -56,7 +71,10 @@
   .hA__foot { grid-template-columns: 1fr; padding-top: clamp(48px, 9vw, 72px); }
 }
 @media (max-width: 560px) {
-  .hA__photo { height: 46vh; min-height: 240px; }
+  .hA__photo { height: auto; min-height: 0; aspect-ratio: 16 / 10; }
+  .hA__dots { gap: 5px; }
+  .hA__dots button { width: 14px; }
+  .hA__dots button[aria-current] { width: 22px; }
   .hA__title { font-size: clamp(1.6rem, 8.4vw, 2.6rem); }
   .hA__title span { white-space: normal; font-size: 0.62em; }
   .hv-band span { font-size: 0.66rem; padding-inline: 16px; }
@@ -65,3 +83,16 @@
   .hv *, .hv { animation: none !important; }
   .hv-band__run { animation: none; }
 }
+
+/* ── Home: values lead on one line, slanted vision text, calendar tweaks ── */
+.values__lead { max-width: none; white-space: nowrap; }
+/* the quote tilts with the box's top and bottom edges */
+.vision__in { transform: rotate(-1deg); transform-origin: 50% 50%; }
+/* calendar: heading left-aligned with the first card */
+.track__head { width: min(100%, 1600px); margin-inline: auto; padding-inline: var(--gutter); }
+@media (max-width: 760px) {
+  .values__lead { white-space: normal; }
+}
+
+/* sponsor pitch title: "Become" above "a sponsor today" */
+.pitch__title { width: fit-content; max-width: 100%; text-align: left; font-size: clamp(1.7rem, 0.9rem + 2.9vw, 3.6rem); }

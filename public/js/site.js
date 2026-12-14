@@ -117,36 +117,63 @@
   }
   const parallax = $$('[data-parallax]');
 
-  /* progress track: vertical scroll drives a horizontal rail */
+  /* calendar: mouse position across photos, nodes, keys and swipes; scrolling stays on the page */
   const track = $('[data-track]');
-  let trackOn = false, trackDist = 0;
-  const rail = track && $('[data-track-rail]', track);
-  const stops = track ? $$('.stop', track) : [];
-  function layoutTrack() {
-    if (!track) return;
-    const want = innerWidth > 900 && innerHeight > 620 && !reduce;
-    track.classList.toggle('is-pinned', want);
-    trackOn = want;
-    if (!want) { track.style.height = ''; rail.style.transform = ''; return; }
-    trackDist = Math.max(0, rail.scrollWidth - innerWidth);
-    track.style.height = innerHeight + trackDist + 'px';
-  }
-  function driveTrack() {
-    if (!track) return;
-    let p;
-    if (trackOn) {
-      p = clamp(-track.getBoundingClientRect().top / (trackDist || 1));
-      rail.style.transform = `translate3d(${-p * trackDist}px,0,0)`;
-    } else {
-      const view = rail.parentElement;
-      p = clamp(view.scrollLeft / Math.max(1, rail.scrollWidth - view.clientWidth));
+  const tl = track && $('[data-tl]', track);
+  const slides = tl ? $$('.tl__slide', tl) : [];
+  const texts = tl ? $$('.tl__text', tl) : [];
+  const nodes = tl ? $$('.tl__node', tl) : [];
+  const rail = tl && $('.tl__rail', tl);
+  const N = slides.length;
+  let cur = -1;
+  function setActive(i) {
+    i = Math.max(0, Math.min(N - 1, i));
+    if (i === cur) return;
+    if (cur >= 0) { tl.style.setProperty('--sk', i > cur ? -6 : 6); clearTimeout(setActive.t); setActive.t = setTimeout(() => tl.style.setProperty('--sk', 0), 320); }
+    cur = i;
+    slides.forEach((s, k) => {
+      const o = k - i;
+      s.style.setProperty('--o', o);
+      s.style.setProperty('--a', Math.min(Math.abs(o), 1));
+      s.classList.toggle('is-active', o === 0);
+      s.classList.toggle('is-near', Math.abs(o) === 1);
+      s.setAttribute('aria-hidden', Math.abs(o) > 1 ? 'true' : 'false');
+    });
+    texts.forEach((t, k) => t.classList.toggle('is-active', k === i));
+    nodes.forEach((n, k) => { n.classList.toggle('is-active', k === i); n.classList.toggle('is-passed', k <= i); });
+    tl.style.setProperty('--p', N > 1 ? i / (N - 1) : 0);
+    if (rail.scrollWidth > rail.clientWidth) {
+      const left = nodes[i].getBoundingClientRect().left - rail.getBoundingClientRect().left + rail.scrollLeft;
+      rail.scrollTo({ left: left - (rail.clientWidth - nodes[i].offsetWidth) / 2, behavior: reduce ? 'auto' : 'smooth' });
     }
-    // the car runs the rail a little ahead of the viewport's left edge
-    const carX = p * (rail.scrollWidth - innerWidth) + innerWidth * (0.12 + 0.76 * p);
-    rail.style.setProperty('--p', clamp(carX / rail.scrollWidth).toFixed(4));
-    stops.forEach((s) => s.classList.toggle('is-passed', s.offsetLeft + 28 <= carX));
   }
-  if (track) rail.parentElement.addEventListener('scroll', driveTrack, { passive: true });
+  function goTo(i) {
+    setActive(i);
+  }
+  if (tl) {
+    setActive(0);
+    const stage = $('.tl__stage', tl);
+    stage.addEventListener('pointermove', (e) => {
+      if (e.pointerType !== 'mouse') return;
+      const { left, width } = stage.getBoundingClientRect();
+      goTo(Math.floor(clamp((e.clientX - left) / width) * N));
+    });
+    nodes.forEach((n) => n.addEventListener('click', () => goTo(+n.dataset.i)));
+    slides.forEach((s) => s.addEventListener('click', () => { if (!s.classList.contains('is-active')) goTo(+s.dataset.i); }));
+    let touch = null;
+    stage.addEventListener('touchstart', (e) => { touch = { x: e.touches[0].clientX, y: e.touches[0].clientY }; }, { passive: true });
+    stage.addEventListener('touchend', (e) => {
+      if (!touch) return;
+      const dx = e.changedTouches[0].clientX - touch.x, dy = e.changedTouches[0].clientY - touch.y; touch = null;
+      if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) goTo(cur + (dx < 0 ? 1 : -1));
+    });
+    stage.addEventListener('touchcancel', () => { touch = null; });
+    tl.tabIndex = 0;
+    tl.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight') { e.preventDefault(); goTo(cur + 1); }
+      if (e.key === 'ArrowLeft') { e.preventDefault(); goTo(cur - 1); }
+    });
+  }
 
   let ticking = false;
   function frame() {
@@ -168,13 +195,12 @@
       const off = (r.top + r.height / 2 - vh / 2) * -(+img.dataset.parallax);
       img.style.transform = `translate3d(0,${off.toFixed(1)}px,0)`;
     });
-    driveTrack();
   }
   const queue = () => { if (!ticking) { ticking = true; requestAnimationFrame(frame); } };
   addEventListener('scroll', queue, { passive: true });
-  addEventListener('resize', () => { layoutTrack(); queue(); });
-  addEventListener('load', () => { layoutTrack(); queue(); });
-  layoutTrack(); frame();
+  addEventListener('resize', queue);
+  addEventListener('load', queue);
+  frame();
 
   /* ── magnetic buttons ──────────────────────────────────── */
   if (matchMedia('(hover: hover)').matches && !reduce) {

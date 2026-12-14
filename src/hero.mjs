@@ -1,6 +1,6 @@
 // The home page hero: pale lavender, a slanted photo carousel (changes every 5 seconds), the
 // wind-tunnel animation, the headline with "together" in a box, and the orange season band.
-import { btn } from './layout.mjs';
+import { btn, icon } from './layout.mjs';
 
 export const lead = `We are FRC Team 11727, SlipStream. A rookie team founded in 2026 at North Creek High School, learning from the drafts of those ahead of us so we can clear the path for whoever comes next.`;
 
@@ -8,7 +8,7 @@ export const ctas = (dark = false) =>
   `<div class="hv__cta">${btn('Join the team', 'join.html', { kind: dark ? 'light' : 'solid' })}${btn('Sponsor us', 'sponsor-us.html', { kind: dark ? 'ghost' : 'line' })}</div>`;
 
 // the orange season band along the bottom of the hero
-const bandItems = ['Season 2027', 'FRC Team 11727', 'North Creek High School', 'Bothell, WA'];
+const bandItems = ['2027 Season', 'FRC Team 11727', 'North Creek High School', 'Bothell, WA'];
 const bandRun = bandItems.map((t) => `<span>${t}</span><i></i>`).join('');
 export const band = `<div class="hv-band" aria-hidden="true"><div class="hv-band__run">${bandRun}${bandRun}${bandRun}${bandRun}</div></div>`;
 
@@ -33,6 +33,8 @@ const carousel = `<figure class="hA__photo" data-carousel>
               : `<img data-src="img/photos/${s.img}" width="${s.w}" height="${s.h}" alt="${s.alt}" style="object-position:${s.pos}" aria-hidden="true">`
           )
           .join('\n        ')}
+        <button class="hA__arrow hA__arrow--prev" type="button" data-dir="-1" aria-label="Previous photo">${icon.caret}</button>
+        <button class="hA__arrow hA__arrow--next" type="button" data-dir="1" aria-label="Next photo">${icon.caret}</button>
         <div class="hA__dots">${slides.map((_, i) => `<button type="button" aria-label="Show photo ${i + 1}"${i === 0 ? ' aria-current="true"' : ''}></button>`).join('')}</div>
       </figure>
       <script>
@@ -54,6 +56,7 @@ const carousel = `<figure class="hA__photo" data-carousel>
             if (!matchMedia('(prefers-reduced-motion: reduce)').matches) t = setInterval(() => show(i + 1), 5000);
           };
           dots.forEach((d, n) => d.addEventListener('click', () => { show(n); start(); }));
+          f.querySelectorAll('.hA__arrow').forEach((b) => b.addEventListener('click', () => { show(i + Number(b.dataset.dir)); start(); }));
           document.addEventListener('visibilitychange', () => (document.hidden ? clearInterval(t) : start()));
           start();
         })();
@@ -61,13 +64,13 @@ const carousel = `<figure class="hA__photo" data-carousel>
 
 export const heroHTML = `
 <section class="hv hA">
-  <canvas class="hv__flow" data-flow="light" data-auto="0.5,0.8" data-interactive aria-hidden="true"></canvas>
+  <canvas class="hv__flow" data-flow="light" data-auto="0.5,0.8" data-interactive data-clear=".hA__title span, .hA__title em, .hA__copy p" aria-hidden="true"></canvas>
   <div class="hA__wrap">
     <div class="hA__stage">
       ${carousel}
     </div>
     <div class="hA__foot">
-      <h1 class="hA__title"><span>We move faster because we move</span> <em>together</em></h1>
+      <h1 class="hA__title"><span>Ride with us, ride the</span> <em><img src="img/brand/wordmark-white.png" width="1000" height="72" alt="slipstream"></em></h1>
       <div class="hA__copy">
         <p class="hv__lead">${lead}</p>
         ${ctas(false)}

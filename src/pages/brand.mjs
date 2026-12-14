@@ -17,7 +17,7 @@ ${pageHero({
 
 <section class="sec" id="logo">
   <div class="wrap">
-    ${sectionHead({ no: '01', label: 'Logo', title: 'Every part means something.' })}
+    ${sectionHead({ no: '01', label: 'Logo', title: 'Every part means something' })}
     <div class="split">
       <div class="logo-stage" data-reveal="clip"><img src="img/brand/logo-color-dark.png" alt="SlipStream primary logo" loading="lazy"></div>
       <dl class="rationale" data-reveal>
@@ -34,7 +34,7 @@ ${pageHero({
 
 <section class="sec sec--mist" id="colour">
   <div class="wrap">
-    ${sectionHead({ no: '02', label: 'Brand colours', title: 'Innovation meets engineering excellence.' })}
+    ${sectionHead({ no: '02', label: 'Brand colors', title: 'Innovation meets engineering excellence' })}
     <p class="lede narrow" data-reveal><b style="color:var(--orange-ink)">Orange</b> is energy, creativity, leadership. <b style="color:var(--teal-ink)">Teal</b> is technology, precision, intelligence. Click a swatch to copy its hex.</p>
     <h3 class="subhead" data-reveal>Primary</h3>
     <ul class="swatches">
@@ -46,20 +46,20 @@ ${pageHero({
     <ul class="swatches">
       ${swatch('Black', '#000000', 'C0 M0 Y0 K100', 'R0 G0 B0')}
       ${swatch('White', '#FFFFFF', 'C0 M0 Y0 K0', 'R255 G255 B255', 'swatch--line')}
-      ${swatch('Grey', '#E7E6E6', 'C2 M2 Y2 K10', 'R231 G230 B230')}
+      ${swatch('Gray', '#E7E6E6', 'C2 M2 Y2 K10', 'R231 G230 B230')}
     </ul>
   </div>
 </section>
 
 <section class="sec" id="usage">
   <div class="wrap">
-    ${sectionHead({ no: '03', label: 'Logo usage', title: 'Dos and don’ts.' })}
+    ${sectionHead({ no: '03', label: 'Logo usage', title: 'Dos and don’ts' })}
     <div class="rules">
       <article class="rule rule--do" data-reveal>
         <h3>Do</h3>
         <ul>
-          <li>Use the full-colour logo on white or on brand purple.</li>
-          <li>Use the one-colour white logo on purple or orange, and the black logo on orange.</li>
+          <li>Use the full-color logo on white or on brand purple.</li>
+          <li>Use the one-color white logo on purple or orange, and the black logo on orange.</li>
           <li>Keep the SlipStream icon together with the team name, always.</li>
           <li>Place the team name and number <b>under</b> the icon.</li>
           <li>Write the name as <b>SlipStream</b>. Both “S”s are capital. Use lowercase <b>slipstream</b> only for the physics idea or the verb.</li>
@@ -80,8 +80,8 @@ ${pageHero({
     <div class="dls">
       ${dl('logo-color-dark.png', 'Primary logo', 'white')}
       ${dl('logo-color-dark-number.png', 'Primary with team number', 'white')}
-      ${dl('logo-color-light.png', 'Colour on purple', 'purple')}
-      ${dl('logo-color-light-number.png', 'Colour on purple, with number', 'purple')}
+      ${dl('logo-color-light.png', 'Color on purple', 'purple')}
+      ${dl('logo-color-light-number.png', 'Color on purple, with number', 'purple')}
       ${dl('logo-white.png', 'White on purple', 'purple')}
       ${dl('logo-white-number.png', 'White on orange, with number', 'orange')}
       ${dl('logo-black.png', 'Black on orange', 'orange')}
@@ -93,7 +93,7 @@ ${pageHero({
 
 <section class="sec sec--mist" id="type">
   <div class="wrap">
-    ${sectionHead({ no: '04', label: 'Typography', title: 'Orbitron and Nunito.' })}
+    ${sectionHead({ no: '04', label: 'Typography', title: 'Orbitron and Nunito' })}
     <div class="types">
       <div class="type" data-reveal><small>Title · Orbitron</small><p class="type__orb">SlipStream</p></div>
       <div class="type" data-reveal style="--d:.06s"><small>Title bold · Orbitron Bold</small><p class="type__orb type__orb--b">SlipStream</p></div>
@@ -106,7 +106,7 @@ ${pageHero({
 <section class="sec" id="social">
   <div class="wrap split">
     <div>
-      ${sectionHead({ no: '05', label: 'Social media', title: 'Avatar and team number.' })}
+      ${sectionHead({ no: '05', label: 'Social media', title: 'Avatar and team number' })}
       <p class="lede" data-reveal>Use a logo <b>without the team number</b>, on a <b>purple background</b>, as the official avatar on every platform.</p>
       <p data-reveal>A number-free logo stays clean, scalable and readable at small sizes. Five-digit team numbers become illegible in circular or square avatars.</p>
       <ul class="checks" data-reveal>
@@ -129,7 +129,7 @@ ${pageHero({
       <div class="fav-tab"><img src="img/brand/favicon-48.png" alt=""><span>SlipStream</span><i>×</i></div>
     </div>
     <div>
-      ${sectionHead({ no: '06', label: 'Favicon', title: 'One S, for small places.' })}
+      ${sectionHead({ no: '06', label: 'Favicon', title: 'One S, for small places' })}
       <p class="lede" data-reveal>The favicon is the tiny icon that represents us on browser tabs, bookmarks and the match scoreboard.</p>
       <p data-reveal>It is the one place the single orange S stands alone.</p>
     </div>
@@ -140,6 +140,6 @@ ${pageHero({
 export default {
   title: 'Brand guidelines',
   description:
-    'SlipStream 11727 brand guidelines: logo rationale, colours, typography, logo dos and don’ts, social media rules and downloads.',
+    'SlipStream 11727 brand guidelines: logo rationale, colors, typography, logo dos and don’ts, social media rules and downloads.',
   body,
 };

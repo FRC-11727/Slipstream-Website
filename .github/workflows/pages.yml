@@ -26,12 +26,22 @@ jobs:
         with:
           node-version: 22
       - run: node build.mjs
-      # Mentor preview: the review branch is built into dist/preview/.
+      # Mentor preview: the review branch is built into dist/preview/ while it exists.
+      # Once it is merged and deleted, the preview is skipped and the deploy still succeeds.
+      - id: preview
+        run: |
+          if git ls-remote --exit-code --heads origin raddy/homepage1205 >/dev/null; then
+            echo "exists=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "exists=false" >> "$GITHUB_OUTPUT"
+          fi
       - uses: actions/checkout@v4
+        if: steps.preview.outputs.exists == 'true'
         with:
           ref: raddy/homepage1205
           path: preview-src
-      - run: cd preview-src && node build.mjs && cp -r dist ../dist/preview
+      - if: steps.preview.outputs.exists == 'true'
+        run: cd preview-src && node build.mjs && cp -r dist ../dist/preview
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
