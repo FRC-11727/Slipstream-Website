@@ -117,7 +117,7 @@
   }
   const parallax = $$('[data-parallax]');
 
-  /* calendar: mouse position across photos, nodes, keys and swipes; scrolling stays on the page */
+  /* calendar: arrow buttons, nodes, keys and swipes; scrolling stays on the page */
   const track = $('[data-track]');
   const tl = track && $('[data-tl]', track);
   const slides = tl ? $$('.tl__slide', tl) : [];
@@ -141,6 +141,7 @@
     });
     texts.forEach((t, k) => t.classList.toggle('is-active', k === i));
     nodes.forEach((n, k) => { n.classList.toggle('is-active', k === i); n.classList.toggle('is-passed', k <= i); });
+    $$('.tl__arrow', tl).forEach((a) => { a.disabled = +a.dataset.dir < 0 ? i === 0 : i === N - 1; });
     tl.style.setProperty('--p', N > 1 ? i / (N - 1) : 0);
     if (rail.scrollWidth > rail.clientWidth) {
       const left = nodes[i].getBoundingClientRect().left - rail.getBoundingClientRect().left + rail.scrollLeft;
@@ -153,11 +154,7 @@
   if (tl) {
     setActive(0);
     const stage = $('.tl__stage', tl);
-    stage.addEventListener('pointermove', (e) => {
-      if (e.pointerType !== 'mouse') return;
-      const { left, width } = stage.getBoundingClientRect();
-      goTo(Math.floor(clamp((e.clientX - left) / width) * N));
-    });
+    $$('.tl__arrow', stage).forEach((a) => a.addEventListener('click', () => goTo(cur + +a.dataset.dir)));
     nodes.forEach((n) => n.addEventListener('click', () => goTo(+n.dataset.i)));
     slides.forEach((s) => s.addEventListener('click', () => { if (!s.classList.contains('is-active')) goTo(+s.dataset.i); }));
     let touch = null;

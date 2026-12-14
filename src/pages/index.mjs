@@ -81,7 +81,6 @@ export const rest = `
   <div class="track__pin">
     <div class="track__head wrap">
       ${sectionHead({ title: 'Our calendar', light: true })}
-      <p class="track__hint">Move across photos or choose a stop ${icon.arrow}</p>
     </div>
     <div class="tl" data-tl style="--n:${progress.length}">
       <div class="tl__rail">
@@ -95,6 +94,8 @@ export const rest = `
         </ol>
       </div>
       <div class="tl__stage">
+        <button type="button" class="tl__arrow tl__arrow--prev" data-dir="-1" aria-label="Previous stop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4 7 12l8 8"/></svg></button>
+        <button type="button" class="tl__arrow tl__arrow--next" data-dir="1" aria-label="Next stop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 4 8 8-8 8"/></svg></button>
         ${progress
           .map(
             (p, i) => `<div class="tl__slide" data-i="${i}">
