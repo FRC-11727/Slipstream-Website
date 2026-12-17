@@ -31,8 +31,8 @@ ${pageHero({
 <section class="sec sec--mist">
   <div class="wrap split">
     <div>
-      ${sectionHead({ no: '02', label: 'How we work', title: 'Lift as climbing' })}
-      <p class="lede" data-reveal>True growth happens together, with collaborating and learning from each other.</p>
+      ${sectionHead({ no: '02', label: 'How we work', title: 'Lift as we climb' })}
+      <p class="lede" data-reveal>True growth happens together, by collaborating and learning from each other.</p>
       <p data-reveal>We build mentorship, active coaching, accountability, and support to accelerate as a team. Mentors guide; students do the work, make the calls and own the results.</p>
       <p data-reveal>We celebrate results together, but we also value the mistakes that taught us how to improve and iterate.</p>
       <div class="row" data-reveal>${btn('Join as a student', 'join.html')}${btn('Join as a mentor', 'join.html#mentors', { kind: 'line' })}</div>
@@ -47,6 +47,6 @@ ${pageHero({
 
 export default {
   title: 'Team structure',
-  description: 'How FRC Team 11727 SlipStream is organised: hardware, design, programming, business, media and outreach.',
+  description: 'How FRC Team 11727 SlipStream is organized: hardware, design, programming, business, media and outreach.',
   body,
 };

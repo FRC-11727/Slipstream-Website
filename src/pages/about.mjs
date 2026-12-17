@@ -78,7 +78,7 @@ ${pageHero({
     <div class="jump">
       ${[
         ['Off-season events', 'Three events in our first fall.', 'events.html'],
-        ['Our robots', 'Venturi and Swervie.', 'robots.html'],
+        ['Our robots', 'Venturi and Swerve Drive.', 'robots.html'],
         ['Team structure', 'Six subteams, one draft.', 'team.html'],
         ['What is FIRST', 'The program behind it all.', 'first.html'],
       ]

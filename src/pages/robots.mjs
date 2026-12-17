@@ -76,7 +76,7 @@ ${pageHero({
 
 <section class="sec" id="swervie">
   <div class="wrap">
-    ${sectionHead({ no: '03', label: '2026 off-season · In progress', title: 'Swervie' })}
+    ${sectionHead({ no: '03', label: '2026 off-season · In progress', title: 'Swerve Drive' })}
     <div class="split split--flip">
       <figure class="frame" data-reveal="clip"><img src="img/photos/swervie-2.jpg" alt="A square swerve drive chassis with four modules on the workshop floor" loading="lazy"><figcaption>Four modules, one frame</figcaption></figure>
       <div>
@@ -97,7 +97,7 @@ ${pageHero({
       ${['swervie-1.jpg', 'swervie-3.jpg', 'swervie-4.jpg', 'swervie-5.jpg']
         .map(
           (f, i) =>
-            `<button type="button" class="gallery__item" data-reveal="clip" style="--d:${i * 0.05}s" data-full="img/photos/${f}"><img src="img/photos/${f}" alt="Swervie chassis during assembly" loading="lazy"></button>`
+            `<button type="button" class="gallery__item" data-reveal="clip" style="--d:${i * 0.05}s" data-full="img/photos/${f}"><img src="img/photos/${f}" alt="Swerve Drive chassis during assembly" loading="lazy"></button>`
         )
         .join('')}
     </div>
@@ -107,6 +107,6 @@ ${pageHero({
 
 export default {
   title: 'Our robots',
-  description: 'Venturi and Swervie: the robots built by FRC Team 11727 SlipStream in their first off-season.',
+  description: 'Venturi and Swerve Drive: the robots built by FRC Team 11727 SlipStream in their first off-season.',
   body,
 };

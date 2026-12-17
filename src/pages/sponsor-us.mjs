@@ -6,7 +6,7 @@ ${pageHero({
   sector: 'Your sponsorship',
   crumbs: ['<a href="sponsors.html">Sponsors</a>'],
   title: 'Sponsor us',
-  lead: 'Put a brand new team on the field, and your name on the robot.',
+  lead: 'Put a brand-new team on the field, and your name on the robot.',
 })}
 
 <section class="sec" id="why">
@@ -22,8 +22,8 @@ ${pageHero({
       </ul>
     </div>
     <figure class="frame" data-reveal="clip">
-      <img src="img/photos/swervie-3.jpg" alt="The Swervie chassis waiting for motors" loading="lazy">
-      <figcaption>Swervie is waiting on eight Kraken X60s</figcaption>
+      <img src="img/photos/swervie-3.jpg" alt="The Swerve Drive chassis waiting for motors" loading="lazy">
+      <figcaption>Swerve Drive is waiting on eight Kraken X60s</figcaption>
     </figure>
   </div>
 </section>

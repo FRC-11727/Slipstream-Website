@@ -1,6 +1,6 @@
 // The home page hero: pale lavender, a slanted photo carousel (changes every 5 seconds), the
 // wind-tunnel animation, the headline with "together" in a box, and the orange season band.
-import { btn } from './layout.mjs';
+import { btn, icon } from './layout.mjs';
 
 export const lead = `We are FRC Team 11727, SlipStream. A rookie team founded in 2026 at North Creek High School, learning from the drafts of those ahead of us so we can clear the path for whoever comes next.`;
 
@@ -33,6 +33,8 @@ const carousel = `<figure class="hA__photo" data-carousel>
               : `<img data-src="img/photos/${s.img}" width="${s.w}" height="${s.h}" alt="${s.alt}" style="object-position:${s.pos}" aria-hidden="true">`
           )
           .join('\n        ')}
+        <button class="hA__arrow hA__arrow--prev" type="button" data-dir="-1" aria-label="Previous photo">${icon.caret}</button>
+        <button class="hA__arrow hA__arrow--next" type="button" data-dir="1" aria-label="Next photo">${icon.caret}</button>
         <div class="hA__dots">${slides.map((_, i) => `<button type="button" aria-label="Show photo ${i + 1}"${i === 0 ? ' aria-current="true"' : ''}></button>`).join('')}</div>
       </figure>
       <script>
@@ -54,6 +56,7 @@ const carousel = `<figure class="hA__photo" data-carousel>
             if (!matchMedia('(prefers-reduced-motion: reduce)').matches) t = setInterval(() => show(i + 1), 5000);
           };
           dots.forEach((d, n) => d.addEventListener('click', () => { show(n); start(); }));
+          f.querySelectorAll('.hA__arrow').forEach((b) => b.addEventListener('click', () => { show(i + Number(b.dataset.dir)); start(); }));
           document.addEventListener('visibilitychange', () => (document.hidden ? clearInterval(t) : start()));
           start();
         })();

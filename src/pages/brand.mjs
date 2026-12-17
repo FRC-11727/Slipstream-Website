@@ -34,7 +34,7 @@ ${pageHero({
 
 <section class="sec sec--mist" id="colour">
   <div class="wrap">
-    ${sectionHead({ no: '02', label: 'Brand colours', title: 'Innovation meets engineering excellence' })}
+    ${sectionHead({ no: '02', label: 'Brand colors', title: 'Innovation meets engineering excellence' })}
     <p class="lede narrow" data-reveal><b style="color:var(--orange-ink)">Orange</b> is energy, creativity, leadership. <b style="color:var(--teal-ink)">Teal</b> is technology, precision, intelligence. Click a swatch to copy its hex.</p>
     <h3 class="subhead" data-reveal>Primary</h3>
     <ul class="swatches">
@@ -46,7 +46,7 @@ ${pageHero({
     <ul class="swatches">
       ${swatch('Black', '#000000', 'C0 M0 Y0 K100', 'R0 G0 B0')}
       ${swatch('White', '#FFFFFF', 'C0 M0 Y0 K0', 'R255 G255 B255', 'swatch--line')}
-      ${swatch('Grey', '#E7E6E6', 'C2 M2 Y2 K10', 'R231 G230 B230')}
+      ${swatch('Gray', '#E7E6E6', 'C2 M2 Y2 K10', 'R231 G230 B230')}
     </ul>
   </div>
 </section>
@@ -58,8 +58,8 @@ ${pageHero({
       <article class="rule rule--do" data-reveal>
         <h3>Do</h3>
         <ul>
-          <li>Use the full-colour logo on white or on brand purple.</li>
-          <li>Use the one-colour white logo on purple or orange, and the black logo on orange.</li>
+          <li>Use the full-color logo on white or on brand purple.</li>
+          <li>Use the one-color white logo on purple or orange, and the black logo on orange.</li>
           <li>Keep the SlipStream icon together with the team name, always.</li>
           <li>Place the team name and number <b>under</b> the icon.</li>
           <li>Write the name as <b>SlipStream</b>. Both “S”s are capital. Use lowercase <b>slipstream</b> only for the physics idea or the verb.</li>
@@ -80,8 +80,8 @@ ${pageHero({
     <div class="dls">
       ${dl('logo-color-dark.png', 'Primary logo', 'white')}
       ${dl('logo-color-dark-number.png', 'Primary with team number', 'white')}
-      ${dl('logo-color-light.png', 'Colour on purple', 'purple')}
-      ${dl('logo-color-light-number.png', 'Colour on purple, with number', 'purple')}
+      ${dl('logo-color-light.png', 'Color on purple', 'purple')}
+      ${dl('logo-color-light-number.png', 'Color on purple, with number', 'purple')}
       ${dl('logo-white.png', 'White on purple', 'purple')}
       ${dl('logo-white-number.png', 'White on orange, with number', 'orange')}
       ${dl('logo-black.png', 'Black on orange', 'orange')}
@@ -140,6 +140,6 @@ ${pageHero({
 export default {
   title: 'Brand guidelines',
   description:
-    'SlipStream 11727 brand guidelines: logo rationale, colours, typography, logo dos and don’ts, social media rules and downloads.',
+    'SlipStream 11727 brand guidelines: logo rationale, colors, typography, logo dos and don’ts, social media rules and downloads.',
   body,
 };
