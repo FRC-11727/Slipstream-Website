@@ -1,5 +1,5 @@
-import { team, links, allSponsors, stemValues, teamValues, progress, communityEvents } from '../data.mjs';
-import { btn, ext, icon, sectionHead, esc } from '../layout.mjs';
+import { team, links, allSponsors, progress, communityEvents } from '../data.mjs';
+import { btn, icon, sectionHead, esc, sponsorLogo, valuesSection } from '../layout.mjs';
 import { heroHTML } from '../hero.mjs';
 
 const stats = [
@@ -10,24 +10,7 @@ const stats = [
     : { n: 3, label: 'Weeks to build robot one', note: 'Venturi, from kitbot to competition', href: 'robots.html#venturi' },
 ];
 
-const valueRows = (list) =>
-  list
-    .map(
-      (v, i) => `<li class="value">
-      <button type="button" aria-expanded="false">
-        <span class="value__no">${String(i + 1).padStart(2, '0')}</span>
-        <span class="value__title">${v.title}</span>
-        <span class="value__x" aria-hidden="true"></span>
-      </button>
-      <div class="value__body"><p>${v.body}</p></div>
-    </li>`
-    )
-    .join('');
-
-const sponsorChip = (s) =>
-  s.logo
-    ? `<span class="logo-chip"><img src="img/sponsors/${s.logo}" alt="${esc(s.name)}" loading="lazy"></span>`
-    : `<span class="logo-chip logo-chip--text">${esc(s.name)}</span>`;
+const sponsorChips = (duplicate) => allSponsors.map((s) => sponsorLogo(s, 'logo-chip', duplicate)).join('');
 
 export const rest = `
 <section class="who" id="who">
@@ -60,22 +43,7 @@ export const rest = `
   </div>
 </section>
 
-<section class="values" id="values">
-  <div class="wrap">
-    ${sectionHead({ title: 'More than a physics concept' })}
-    <p class="values__lead" data-reveal>SlipStream is our way of working together as a team.</p>
-    <div class="values__grid">
-      <div class="values__col" data-reveal>
-        <h3><span class="dot dot--orange"></span>STEM values</h3>
-        <ul class="values__list" data-accordion>${valueRows(stemValues)}</ul>
-      </div>
-      <div class="values__col" data-reveal style="--d:.12s">
-        <h3><span class="dot dot--teal"></span>Team values</h3>
-        <ul class="values__list" data-accordion>${valueRows(teamValues)}</ul>
-      </div>
-    </div>
-  </div>
-</section>
+${valuesSection}
 
 <section class="track" id="progress" data-track>
   <div class="track__pin">
@@ -155,7 +123,7 @@ export const rest = `
     ${sectionHead({ label: 'The grid behind us', title: 'Thank you to our sponsors' })}
   </div>
   <div class="marquee marquee--logos" data-reveal>
-    <div class="marquee__run">${allSponsors.map(sponsorChip).join('')}${allSponsors.map(sponsorChip).join('')}</div>
+    <div class="marquee__run">${sponsorChips(false)}${sponsorChips(true)}</div>
   </div>
   <div class="wrap thanks__more" data-reveal>${btn('All sponsors', 'sponsors.html', { kind: 'line' })}</div>
 </section>

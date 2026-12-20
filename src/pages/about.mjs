@@ -1,16 +1,5 @@
-import { team, stemValues, teamValues } from '../data.mjs';
-import { btn, pageHero, sectionHead, icon } from '../layout.mjs';
-
-const vals = (list, tone) =>
-  list
-    .map(
-      (v, i) => `<li class="vcard vcard--${tone}" data-reveal style="--d:${i * 0.07}s">
-      <span class="vcard__no">${String(i + 1).padStart(2, '0')}</span>
-      <h3>${v.title}</h3>
-      <p>${v.body}</p>
-    </li>`
-    )
-    .join('');
+import { team } from '../data.mjs';
+import { btn, pageHero, sectionHead, icon, valuesSection } from '../layout.mjs';
 
 const body = `
 ${pageHero({
@@ -49,28 +38,20 @@ ${pageHero({
       <figcaption>Build night in the workshop</figcaption>
     </figure>
     <div>
-      ${sectionHead({ no: '03', label: 'What a slipstream is', title: 'The physics we named ourselves after' })}
-      <p class="lede" data-reveal>When one car follows closely behind another, the lead car pushes the air aside and the car behind meets less resistance. Both go faster than either would alone.</p>
-      <p data-reveal>That is how we think about a rookie year. Veteran teams have already cut through the air in front of us, and they have been generous about letting us tuck in behind them. SlipStream is positioned not just as speed or a race, but as collective acceleration.</p>
+      ${sectionHead({ no: '03', label: 'What is a slipstream?', title: 'The science behind our name' })}
+      <p class="lede" data-reveal>In Formula 1, a slipstream occurs when one car follows another through the air, reducing aerodynamic drag and allowing the trailing car to gain speed.</p>
+      <p data-reveal>At SlipStream, we believe the same principle applies to learning. When we share knowledge, mentor one another, and build on each other’s experiences, we reduce barriers and accelerate together.</p>
+      <p data-reveal><strong>Our name represents more than speed. It represents collective progress.</strong></p>
       <ul class="keys" data-reveal>
-        <li><span class="dot dot--orange"></span><b>Orange</b> Energy, creativity, leadership</li>
-        <li><span class="dot dot--teal"></span><b>Teal</b> Technology, precision, intelligence</li>
-        <li><span class="dot dot--purple"></span><b>Together</b> Innovation meets engineering excellence</li>
+        <li><span class="dot dot--orange"></span><b>Orange</b> &mdash; Energy, creativity, and leadership.</li>
+        <li><span class="dot dot--teal"></span><b>Cyan</b> &mdash; Technology, precision, and innovation.</li>
+        <li><span class="dot dot--purple"></span><b>Purple</b> &mdash; Ambition, unity, and excellence.</li>
       </ul>
     </div>
   </div>
 </section>
 
-<section class="sec sec--mist" id="values">
-  <div class="wrap">
-    ${sectionHead({ no: '04', label: 'Core values', title: 'More than a physics concept' })}
-    <p class="lede narrow" data-reveal>SlipStream is our way of thinking and working together as a team.</p>
-    <h3 class="subhead" data-reveal><span class="dot dot--teal"></span>STEM values</h3>
-    <ul class="vgrid vgrid--4">${vals(stemValues, 'teal')}</ul>
-    <h3 class="subhead" data-reveal><span class="dot dot--orange"></span>Team values</h3>
-    <ul class="vgrid vgrid--3">${vals(teamValues, 'orange')}</ul>
-  </div>
-</section>
+${valuesSection}
 
 <section class="sec">
   <div class="wrap">
@@ -80,7 +61,6 @@ ${pageHero({
         ['Off-season events', 'Three events in our first fall.', 'events.html'],
         ['Our robots', 'Venturi and Swerve Drive.', 'robots.html'],
         ['Team structure', 'Six subteams, one draft.', 'team.html'],
-        ['What is FIRST', 'The program behind it all.', 'first.html'],
       ]
         .map(
           ([t, d, h], i) => `<a class="jump__item" href="${h}" data-reveal style="--d:${i * 0.06}s"><h3>${t}</h3><p>${d}</p>${icon.arrow}</a>`

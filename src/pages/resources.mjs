@@ -19,6 +19,7 @@ const docs = [
 
 const common = [
   ['Brand guidelines', 'Logo, color, type and naming', 'brand.html', true],
+  ['What is FIRST', 'The program behind it all.', 'first.html', true],
   ['Student interest form', 'Tell us you want in', links.interestForm],
   ['Donate', 'Give Lively, through Washington FIRST Robotics', links.donate],
   ['Amazon wishlist', 'Send a tool or part directly', links.amazonWishlist],

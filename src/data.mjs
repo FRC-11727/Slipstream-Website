@@ -73,7 +73,10 @@ export const tiers = [
     sponsors: [
       { name: 'The Home Depot', url: 'https://www.homedepot.com/', logo: 'home-depot.png' },
       { name: 'Banner Bank', url: 'https://www.bannerbank.com/', logo: 'banner-bank.png' },
-      { name: 'Triton Homes', url: null, logo: 'triton.png' },
+      { name: 'Triton Homes', url: 'https://triton-homes.com/index.html', logo: 'triton.png' },
+      { name: 'Best in Class', url: 'https://bestinclasseducation.com/locations/bothell/', logo: 'best-in-class.png' },
+      { name: 'HEMA Real Estate', url: 'https://hemarealestate.com/', logo: 'hema-real-estate.png' },
+      { name: 'State Farm - Rocio Luna-Culotti, Local Bothell Agent, 425-318-4143', url: 'tel:+14253184143', logo: 'state-farm.png' },
     ],
   },
   {

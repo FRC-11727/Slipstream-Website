@@ -12,9 +12,9 @@ ${pageHero({
 <section class="sec" id="why">
   <div class="wrap split">
     <div>
-      ${sectionHead({ no: '01', label: 'Why sponsor us', title: 'We started with a blank workshop' })}
-      <p class="lede" data-reveal>Running a successful robotics team is an expensive endeavor, but the impact it creates is worth the investment.</p>
-      <p data-reveal>Your sponsorship will help us build competitive robots, purchase tools and materials, and fund travel to competitions, providing hands-on STEM opportunities for students who are passionate about engineering, innovation, and teamwork.</p>
+      ${sectionHead({ no: '01', label: 'Why sponsor us', title: 'Fuel the next generation' })}
+      <p class="lede" data-reveal>Every student deserves the opportunity to explore, innovate, and lead.</p>
+      <p data-reveal>Your sponsorship puts students in the driver’s seat, giving them the tools, resources, and hands-on experience to turn ideas into reality, on and off the competition field.</p>
       <ul class="costs" data-reveal>
         <li><b>Robots</b><span>Motors, swerve modules, electronics, raw stock</span></li>
         <li><b>Tools</b><span>The workshop we are still filling</span></li>
@@ -43,7 +43,7 @@ ${pageHero({
         )
         .join('')}
     </ul>
-    <p class="note" data-reveal>Benefits for each tier are listed in the sponsorship packet below. If you want your sponsorship to go to a specific budget, we would be happy to arrange that.</p>
+    <p class="note" data-reveal>Benefits for each tier are listed in the sponsorship packet below. You can direct your sponsorship to robot parts, workshop tools, or competition travel.</p>
     <div class="row" data-reveal>
       <a class="btn btn--solid" href="mailto:${team.email}?subject=Sponsoring%20SlipStream%2011727" data-magnet><span>Email ${team.email}</span>${icon.mail}</a>
       ${btn('Open the sponsorship packet', links.sponsorPacket, { kind: 'line', external: true })}
@@ -62,7 +62,7 @@ ${pageHero({
 
 <section class="sec sec--mist" id="other">
   <div class="wrap">
-    ${sectionHead({ no: '04', label: 'Other ways to give', title: 'Not a company? Still counts' })}
+    ${sectionHead({ no: '04', label: 'Other ways to give', title: 'Everyone can fuel our journey' })}
     <div class="ways">
       <article class="way" data-reveal>
         <p class="tag tag--orange">Individual</p>
@@ -97,14 +97,12 @@ ${pageHero({
   </div>
 </section>
 
-<section class="sec" id="store">
+<section class="band band--purple" id="store">
+  <div class="band__checker" aria-hidden="true"></div>
   <div class="wrap">
-    ${sectionHead({ no: '05', label: 'Team store', title: 'Merch is on the way' })}
-    <div class="soon" data-reveal>
-      <div class="soon__checker" aria-hidden="true"></div>
-      <p><b>Soon</b> SlipStream shirts and stickers. Follow our Instagram to hear when the store opens.</p>
-    </div>
-    <div class="row" data-reveal>${btn('Visit the store', links.store, { kind: 'line', external: true })}</div>
+    ${sectionHead({ no: '05', label: 'Team store', title: 'Merch is on the way', light: true })}
+    <p class="lede narrow" data-reveal>SlipStream shirts and stickers. Follow our Instagram to hear when the store opens.</p>
+    <div class="row" data-reveal>${btn('Visit the store', links.store, { kind: 'light', external: true })}</div>
   </div>
 </section>
 `;
