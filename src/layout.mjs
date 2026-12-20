@@ -1,4 +1,4 @@
-import { team, links } from './data.mjs';
+import { team, links, stemValues, teamValues } from './data.mjs';
 
 export const esc = (s) =>
   String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -15,12 +15,52 @@ export const icon = {
 /** Link attributes for an external URL. */
 export const ext = (url) => `href="${esc(url)}" target="_blank" rel="noopener"`;
 
+export function sponsorLogo({ name, url, logo }, className, duplicate = false) {
+  const content = logo
+    ? `<img src="img/sponsors/${logo}" alt="${esc(name)}" loading="lazy">`
+    : `<span class="scard__name">${esc(name)}</span>`;
+  if (!url) return `<span class="${className}">${content}</span>`;
+  const attrs = url.startsWith('tel:') ? `href="${esc(url)}"` : ext(url);
+  return `<a class="${className}" ${attrs}${duplicate ? ' tabindex="-1" aria-hidden="true"' : ''}>${content}</a>`;
+}
+
 /** A button-style link. Pass url=null to render a disabled "coming soon" chip. */
 export function btn(label, url, { kind = 'solid', external = false, magnet = true } = {}) {
   if (!url) return `<span class="btn btn--${kind} is-soon" aria-disabled="true"><span>${esc(label)}</span><em>Coming soon</em></span>`;
   const attrs = external ? ext(url) : `href="${esc(url)}"`;
   return `<a class="btn btn--${kind}" ${attrs}${magnet ? ' data-magnet' : ''}><span>${esc(label)}</span>${external ? icon.out : icon.arrow}</a>`;
 }
+
+const valueRows = (list) =>
+  list
+    .map(
+      (v, i) => `<li class="value">
+      <button type="button" aria-expanded="false">
+        <span class="value__no">${String(i + 1).padStart(2, '0')}</span>
+        <span class="value__title">${v.title}</span>
+        <span class="value__x" aria-hidden="true"></span>
+      </button>
+      <div class="value__body"><p>${v.body}</p></div>
+    </li>`
+    )
+    .join('');
+
+export const valuesSection = `<section class="values" id="values">
+  <div class="wrap">
+    ${sectionHead({ label: 'Core values', title: 'What drives us' })}
+    <p class="values__lead" data-reveal>At SlipStream, our values shape how we think, build, and work together. They drive us to innovate, support one another, and accelerate as a team.</p>
+    <div class="values__grid">
+      <div class="values__col" data-reveal>
+        <h3><span class="dot dot--orange"></span>STEM values</h3>
+        <ul class="values__list" data-accordion>${valueRows(stemValues)}</ul>
+      </div>
+      <div class="values__col" data-reveal style="--d:.12s">
+        <h3><span class="dot dot--teal"></span>Team values</h3>
+        <ul class="values__list" data-accordion>${valueRows(teamValues)}</ul>
+      </div>
+    </div>
+  </div>
+</section>`;
 
 const nav = [
   {
@@ -31,7 +71,6 @@ const nav = [
       ['Off-season events', 'events.html', 'Bordie, Girls Gen, Block Party'],
       ['Our robots', 'robots.html', 'Venturi and Swerve Drive'],
       ['Team structure', 'team.html', 'Six subteams, one draft'],
-      ['What is FIRST', 'first.html', 'The sport for the mind'],
     ],
   },
   {
@@ -52,6 +91,7 @@ const nav = [
     items: [
       ['Documentation', 'resources.html', 'Binder, handbook, links'],
       ['Brand guidelines', 'brand.html', 'Logo, color and type'],
+      ['What is FIRST', 'first.html', 'The sport for the mind'],
     ],
   },
   { label: 'Join us', href: 'join.html' },
