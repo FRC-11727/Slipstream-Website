@@ -54,8 +54,8 @@ ${pageHero({
 <section class="sec" id="packet">
   <div class="wrap">
     ${sectionHead({ no: '03', label: 'Sponsorship packet', title: 'Everything in one PDF' })}
-    <div class="embed" data-reveal>
-      <iframe src="${links.sponsorPacketEmbed}" title="SlipStream sponsorship packet" loading="lazy" allow="autoplay"></iframe>
+    <div class="embed embed--pdf-page" data-reveal>
+      <iframe src="docs/sponsorship-brochure.pdf#page=2" title="Sponsorship brochure, page 2" loading="lazy"></iframe>
     </div>
   </div>
 </section>

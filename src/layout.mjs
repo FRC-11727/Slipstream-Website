@@ -212,7 +212,7 @@ function footer(light = false) {
 /** Purple title band used at the top of every inner page. */
 export function pageHero({ sector, title, lead, crumbs = [] }) {
   return `<section class="phero">
-  <canvas class="phero__flow" data-flow="dark" aria-hidden="true"></canvas>
+  <canvas class="phero__flow" data-flow="dark" data-clear=".phero__title, .phero__lead" aria-hidden="true"></canvas>
   <div class="phero__in">
     <p class="kicker kicker--light"><a href="index.html">Home</a>${crumbs.map((c) => `<span>/</span>${c}`).join('')}<span>/</span><b>${sector}</b></p>
     <h1 class="phero__title" data-split>${title}</h1>

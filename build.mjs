@@ -5,7 +5,7 @@ import { copyFile, mkdir, readdir, rm, writeFile, readFile, stat } from 'node:fs
 import { watch } from 'node:fs';
 import { createServer } from 'node:http';
 import { spawn } from 'node:child_process';
-import { extname, join, normalize } from 'node:path';
+import { extname, isAbsolute, join, relative, resolve, sep } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const root = fileURLToPath(new URL('.', import.meta.url));
@@ -50,19 +50,25 @@ const types = {
 
 function serve(port = 4321) {
   createServer(async (req, res) => {
-    let p = normalize(decodeURIComponent(new URL(req.url, 'http://x').pathname));
-    if (p.endsWith('/')) p += 'index.html';
-    let file = join(dist, p);
-    if (!file.startsWith(dist)) return res.writeHead(403).end();
+    let p;
     try {
-      if ((await stat(file)).isDirectory()) file = join(file, 'index.html');
-      res.writeHead(200, { 'content-type': types[extname(file)] || 'application/octet-stream', 'cache-control': 'no-store' });
-      res.end(await readFile(file));
+      p = decodeURIComponent(new URL(req.url, 'http://x').pathname);
+    } catch {
+      return res.writeHead(400, { 'content-type': 'text/plain; charset=utf-8' }).end('Bad request');
+    }
+    if (p.endsWith('/')) p += 'index.html';
+    const file = resolve(dist, `.${p}`);
+    const fromDist = relative(dist, file);
+    if (fromDist === '..' || fromDist.startsWith(`..${sep}`) || isAbsolute(fromDist)) return res.writeHead(403).end();
+    try {
+      const target = (await stat(file)).isDirectory() ? join(file, 'index.html') : file;
+      res.writeHead(200, { 'content-type': types[extname(target)] || 'application/octet-stream', 'cache-control': 'no-store' });
+      res.end(await readFile(target));
     } catch {
       res.writeHead(404, { 'content-type': types['.html'] });
       res.end(await readFile(join(dist, '404.html')).catch(() => 'Not found'));
     }
-  }).listen(port, () => console.log(`http://localhost:${port}`));
+  }).listen(port, '127.0.0.1', () => console.log(`http://127.0.0.1:${port}`));
 }
 
 if (process.argv.includes('--serve')) {
