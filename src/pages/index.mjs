@@ -1,10 +1,10 @@
-import { team, links, allSponsors, progress, communityEvents } from '../data.mjs';
+import { team, links, allSponsors, progress } from '../data.mjs';
 import { btn, icon, sectionHead, esc, sponsorLogo, valuesSection } from '../layout.mjs';
 import { heroHTML } from '../hero.mjs';
 
 const stats = [
   { n: 3, label: 'Off-season events', note: 'Bordie Blast, Girls Gen and PNW Block Party', href: 'events.html' },
-  { n: communityEvents.length + 4, label: 'Outreach events', note: 'In the community and across Northshore School District', href: 'impact.html' },
+  { n: 9, label: 'Outreach events', note: 'In the community and across Northshore School District', href: 'impact.html' },
   team.students
     ? { n: team.students, label: 'Students', note: 'Across six subteams', href: 'team.html' }
     : { n: 3, label: 'Weeks to build robot one', note: 'Venturi, from kitbot to competition', href: 'robots.html#venturi' },
@@ -16,7 +16,7 @@ export const rest = `
 <section class="who" id="who">
   <div class="who__bg" aria-hidden="true"><img src="img/photos/team-wide.jpg" alt="" loading="lazy" data-parallax="0.12"></div>
   <div class="wrap">
-    ${sectionHead({ title: 'A rookie team in <em>someone else’s draft.</em> For now' })}
+    ${sectionHead({ title: 'A rookie team in <em>someone else’s draft</em> For now' })}
     <p class="who__scrub" data-scrub>Our team brings the concept of slipstreams to life, proving that we move faster when we move together. With mentorship, teamwork, learning, and building, we create momentum that extends beyond robotics into our local community, empowering others in STEM to become inventors, engineers, and leaders.</p>
     <ul class="stats">
       ${stats

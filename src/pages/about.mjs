@@ -11,7 +11,7 @@ ${pageHero({
 <section class="sec">
   <div class="wrap split">
     <div>
-      ${sectionHead({ no: '01', label: 'SlipStream intro', title: 'We move faster <em>together.</em>' })}
+      ${sectionHead({ no: '01', label: 'SlipStream intro', title: 'We move faster <em>together</em>' })}
       <p class="lede" data-reveal>Our team brings the concept of slipstreams to life, proving that we move faster when we move together. Inspired by a physics principle, our FRC philosophy centers on collaboration with others.</p>
       <p data-reveal>With mentorship, teamwork, learning, and building, we create momentum that extends beyond robotics into our local community, empowering others in STEM to become inventors, engineers, and leaders.</p>
       <p data-reveal>By constantly improving ourselves and our peers, we are turning setbacks into speed. Though we are currently rookies learning from the drafts of those before us, our goal is to become the leaders who clear the path ahead and help others around us.</p>

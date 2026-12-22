@@ -105,7 +105,7 @@ ${pageHero({
 
 <section class="sec">
   <div class="wrap center">
-    <h2 class="shead__title" data-split>Next stop: our rookie season.</h2>
+    <h2 class="shead__title" data-split>Next stop: our rookie season</h2>
     <p class="lede narrow" data-reveal>Kickoff is in January. Everything above was practice for it.</p>
     <div class="row" data-reveal>${btn('Our robots', 'robots.html')}${btn('Support the season', 'sponsor-us.html', { kind: 'line' })}</div>
   </div>

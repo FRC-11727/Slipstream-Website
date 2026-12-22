@@ -62,7 +62,7 @@ ${pageHero({
   <div class="wrap split">
     <div>
       <p class="kicker kicker--light">Mentors</p>
-      <h2 class="band__q" data-split>Be the car in front.</h2>
+      <h2 class="band__q" data-split>Be the car in front</h2>
       <p class="lede" data-reveal>Help teach and inspire our students, regardless of your background or experience.</p>
       <p data-reveal>Engineers, machinists, programmers, designers, accountants, marketers, parents. If you know how to do something and are willing to show a high schooler, a rookie team will put that to use straight away.</p>
       <div class="row" data-reveal>
