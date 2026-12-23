@@ -5,7 +5,7 @@ const body = `
 ${pageHero({
   sector: 'Contact',
   title: 'Contact us',
-  lead: 'Sponsorships, mentoring, event invites or just a question about the robot.',
+  lead: 'Sponsorships, mentoring, event invites or just a question about the robot',
 })}
 
 <section class="sec">

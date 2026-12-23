@@ -6,7 +6,7 @@ ${pageHero({
   sector: 'Our sponsors',
   crumbs: ['<a href="sponsors.html">Sponsors</a>'],
   title: 'Thank you<br> to our sponsors',
-  lead: 'A rookie team is a bet. These are the people who made it.',
+  lead: 'A rookie team is a bet. These are the people who made it',
 })}
 
 <section class="sec">

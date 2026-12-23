@@ -22,8 +22,10 @@ ${pageHero({
       </ul>
     </div>
     <figure class="frame" data-reveal="clip">
-      <img src="img/photos/swervie-3.jpg" alt="The Swerve Drive chassis waiting for motors" loading="lazy">
-      <figcaption>Swerve Drive is waiting on eight Kraken X60s</figcaption>
+      <div class="sponsor-team-photo">
+        <img src="img/photos/team.png" alt="SlipStream students posing with a robot in a gym" loading="lazy">
+      </div>
+      <figcaption>SlipStream team photo</figcaption>
     </figure>
   </div>
 </section>

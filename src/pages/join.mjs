@@ -5,7 +5,7 @@ const body = `
 ${pageHero({
   sector: 'Join us',
   title: 'Join us',
-  lead: 'New team. New season. Building from scratch. There is room in the draft.',
+  lead: "New team, new season, there's a place for you on the starting grid",
 })}
 
 <section class="sec" id="students">

@@ -33,7 +33,7 @@ const body = `
 ${pageHero({
   sector: 'Resources',
   title: 'Resources',
-  lead: 'Shared acceleration of knowledge. What we learn, we publish.',
+  lead: 'Shared acceleration of knowledge. What we learn, we publish',
 })}
 
 <section class="sec">
