@@ -46,6 +46,7 @@ async function build() {
 const types = {
   '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.png': 'image/png',
   '.jpg': 'image/jpeg', '.svg': 'image/svg+xml', '.ico': 'image/x-icon', '.json': 'application/json',
+  '.pdf': 'application/pdf',
 };
 
 function serve(port = 4321) {
@@ -62,7 +63,9 @@ function serve(port = 4321) {
     if (fromDist === '..' || fromDist.startsWith(`..${sep}`) || isAbsolute(fromDist)) return res.writeHead(403).end();
     try {
       const target = (await stat(file)).isDirectory() ? join(file, 'index.html') : file;
-      res.writeHead(200, { 'content-type': types[extname(target)] || 'application/octet-stream', 'cache-control': 'no-store' });
+      const headers = { 'content-type': types[extname(target)] || 'application/octet-stream', 'cache-control': 'no-store' };
+      if (extname(target).toLowerCase() === '.pdf') headers['content-disposition'] = 'inline';
+      res.writeHead(200, headers);
       res.end(await readFile(target));
     } catch {
       res.writeHead(404, { 'content-type': types['.html'] });

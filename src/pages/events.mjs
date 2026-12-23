@@ -13,13 +13,13 @@ ${pageHero({
   sector: 'Off-season events',
   crumbs: ['<a href="about.html">About</a>'],
   title: 'Off-season events',
-  lead: 'Three events in our first fall. One with our own robot, two in the draft of a team that let us in.',
+  lead: 'Three events in our first fall. One with our own robot, two in the slipstream of a team that shared its momentum',
 })}
 
 <section class="sec">
   <div class="wrap narrow-wrap">
-    <p class="lede" data-reveal>As a proud rookie FRC team we are embarking on an exciting journey of innovation, teamwork, and engineering excellence. We gained hands-on experience in robotics design, programming, CAD, fabrication, business operations, and community outreach while building a culture of collaboration and continuous learning.</p>
-    <p data-reveal>Although we are new to FRC, we are driven by a passion to create meaningful impact in our school and community while inspiring the next generation of STEM leaders.</p>
+    <p class="lede" data-reveal>Off-season events gave us a head start on our rookie season. At Bordie Blast and Girls Generation, we worked alongside FRC Team 9450, Velocity Raptors, who showed us how a competition day really runs. At PNW Block Party, we ran on our own with our robot, Venturi.</p>
+    <p data-reveal>Each event gave our students hands-on practice before build season. We're bringing those lessons to the 2027 starting grid.</p>
     <nav class="pills" data-reveal aria-label="Events on this page">
       <a href="#bordie">Bordie Blast</a><a href="#girls-gen">Girls Gen</a><a href="#block-party">PNW Block Party</a>
     </nav>
@@ -28,15 +28,15 @@ ${pageHero({
 
 <section class="sec sec--mist event" id="bordie">
   <div class="wrap">
-    ${sectionHead({ no: '01', label: 'Hosted by Robototes', title: 'Bordie Blast' })}
+    ${sectionHead({ no: '01', label: 'Hosted by Robototes, 2412', title: 'Bordie Blast' })}
     <div class="split split--flip">
       <figure class="frame" data-reveal="clip">
-        <img src="img/photos/bordie-gravi.jpg" alt="Robot 9988 Gravi-Tee-Rex on its cart" loading="lazy">
-        <figcaption>9988 Gravi-Tee-Rex</figcaption>
+        <img src="img/photos/bordie-gravi.jpg" alt="Robot 9988 Gravi-T-Rex on its cart" loading="lazy">
+        <figcaption>9988 Gravi-T-Rex</figcaption>
       </figure>
       <div>
         <p class="lede" data-reveal>We want to extend our heartfelt gratitude to Team 9450 for welcoming us onto their team.</p>
-        <p data-reveal>Competing with their second robot, 9988 Gravi-Tee-Rex, was an invaluable learning experience for our drive crew. With 9450’s mentorship, technical guidance, and unwavering support, we successfully advanced to the Playoffs as the 4th-seeded alliance.</p>
+        <p data-reveal>Competing with their second robot, 9988 Gravi-T-Rex, was an invaluable learning experience for our drive crew. With 9450’s mentorship, technical guidance, and unwavering support, we successfully advanced to the Playoffs as the 4th-seeded alliance.</p>
         <p data-reveal>Thank you, 9450, for exemplifying the spirit of collaboration.</p>
         <p class="note" data-reveal>Search for team <b>9988</b> on The Blue Alliance to see our matches.</p>
       </div>
@@ -54,7 +54,7 @@ ${pageHero({
 
 <section class="sec event" id="girls-gen">
   <div class="wrap">
-    ${sectionHead({ no: '02', label: 'Hosted by Bear Metal', title: 'Girls Gen' })}
+    ${sectionHead({ no: '02', label: 'Hosted by Bear Metal, 2046', title: 'Girls Gen' })}
     <div class="split">
       <div>
         <p class="lede" data-reveal>We had the fantastic opportunity to shadow and support Team 9450 during their competition.</p>
@@ -87,10 +87,10 @@ ${pageHero({
         <figcaption>Team photo after matches</figcaption>
       </figure>
       <div>
-        <p class="lede" data-reveal>Our first competition with our own robot.</p>
-        <p data-reveal>In this year’s off-season we participated in the PNW Block Party, hosted by 2910 Jack in the Bot. We went up against many competitive teams, including 2910, 9450 and 4089. We learned a lot of new things and came away understanding how competitions actually work.</p>
-        <p data-reveal>We brought Venturi, the first robot we ever built.</p>
-        <div data-reveal>${btn('Meet Venturi', 'robots.html#venturi', { kind: 'line' })}</div>
+        <p class="lede" data-reveal>Our first robot. Our first competition on our own.</p>
+        <p class="lede" data-reveal>Before our rookie season even began, we designed, built, and programmed Venturi, the first robot in SlipStream history. At PNW Block Party, we put it on the field against veteran teams, including world champions.</p>
+        <p data-reveal>Our team drove every match, ran the pit, and kept Venturi ready to compete. We left with a clear understanding of how competitions work and a list of improvements to build into our next robot. We're proud of what we built, and grateful to Jack in the Bot for hosting.</p>
+        <div class="row" data-reveal>${btn('Meet Venturi', 'robots.html#venturi', { kind: 'line' })}</div>
       </div>
     </div>
     ${gallery([

@@ -6,7 +6,7 @@ ${pageHero({
   sector: 'Your sponsorship',
   crumbs: ['<a href="sponsors.html">Sponsors</a>'],
   title: 'Sponsor us',
-  lead: 'Put a brand-new team on the field, and your name on the robot.',
+  lead: 'Put a brand-new team on the field, and your name on the robot',
 })}
 
 <section class="sec" id="why">
@@ -22,8 +22,10 @@ ${pageHero({
       </ul>
     </div>
     <figure class="frame" data-reveal="clip">
-      <img src="img/photos/swervie-3.jpg" alt="The Swerve Drive chassis waiting for motors" loading="lazy">
-      <figcaption>Swerve Drive is waiting on eight Kraken X60s</figcaption>
+      <div class="sponsor-team-photo">
+        <img src="img/photos/team.png" alt="SlipStream students posing with a robot in a gym" loading="lazy">
+      </div>
+      <figcaption>SlipStream team photo</figcaption>
     </figure>
   </div>
 </section>
@@ -46,14 +48,13 @@ ${pageHero({
     <p class="note" data-reveal>Benefits for each tier are listed in the sponsorship packet below. You can direct your sponsorship to robot parts, workshop tools, or competition travel.</p>
     <div class="row" data-reveal>
       <a class="btn btn--solid" href="mailto:${team.email}?subject=Sponsoring%20SlipStream%2011727" data-magnet><span>Email ${team.email}</span>${icon.mail}</a>
-      ${btn('Open the sponsorship packet', links.sponsorPacket, { kind: 'line', external: true })}
     </div>
   </div>
 </section>
 
 <section class="sec" id="packet">
   <div class="wrap">
-    ${sectionHead({ no: '03', label: 'Sponsorship packet', title: 'Everything in one PDF' })}
+    ${sectionHead({ no: '03', label: 'Sponsorship packet', title: 'Explore sponsorship opportunities' })}
     <div class="embed embed--pdf-page" data-reveal>
       <iframe src="docs/sponsorship-brochure.pdf#page=2" title="Sponsorship brochure, page 2" loading="lazy"></iframe>
     </div>

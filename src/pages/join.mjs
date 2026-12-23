@@ -1,11 +1,11 @@
 import { links, team, subteams } from '../data.mjs';
-import { btn, icon, pageHero, sectionHead } from '../layout.mjs';
+import { btn, esc, icon, pageHero, sectionHead } from '../layout.mjs';
 
 const body = `
 ${pageHero({
   sector: 'Join us',
   title: 'Join us',
-  lead: 'New team. New season. Building from scratch. There is room in the draft.',
+  lead: "New team, new season, there's a place for you on the starting grid",
 })}
 
 <section class="sec" id="students">
@@ -14,7 +14,7 @@ ${pageHero({
       ${sectionHead({ no: '01', label: 'Students', title: 'No robotics experience required' })}
       <p class="lede" data-reveal>If you go to ${team.school} and want to build something real, you are who we are looking for.</p>
       <p data-reveal>You will learn teamwork, design, CAD, machining, programming, business and more, from mentors and from each other. We recruit for six subteams:</p>
-      <ul class="chips" data-reveal>${subteams.map((s) => `<li>${s.name}</li>`).join('')}</ul>
+      <ul class="chips" data-reveal>${subteams.map((s) => `<li>${esc(s.name)}</li>`).join('')}</ul>
       <div class="row" data-reveal>
         ${btn('Fill in the interest form', links.interestForm, { external: true })}
         ${btn('What is FRC?', 'first.html#frc', { kind: 'line' })}

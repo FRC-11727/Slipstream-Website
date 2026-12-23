@@ -6,7 +6,7 @@ ${pageHero({
   sector: 'What is FIRST',
   crumbs: ['<a href="resources.html">Resources</a>'],
   title: 'What is <i>FIRST</i>®',
-  lead: 'For Inspiration and Recognition of Science and Technology.',
+  lead: 'For Inspiration and Recognition of Science and Technology',
 })}
 
 <section class="sec">
