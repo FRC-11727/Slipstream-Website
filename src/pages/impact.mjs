@@ -26,7 +26,7 @@ ${pageHero({
 
 <section class="sec">
   <div class="wrap narrow-wrap">
-    <p class="lede" data-reveal>A slipstream only works if someone is close enough to use it. So we show up: at community events around Bothell, and at our own school and district, with a robot, a trifold and time to answer questions.</p>
+    <p class="lede" data-reveal>From city festivals to school campuses, SlipStream puts robotics within reach. We bring robots to our community, teach the next generation of builders, and create tools for teams everywhere.</p>
     <nav class="pills" data-reveal aria-label="Sections on this page">
       <a href="#community">Community events</a><a href="#nsd">NSD events</a><a href="#scouting">Scouting app</a>
     </nav>
