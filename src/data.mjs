@@ -207,23 +207,23 @@ export const progress = [
 export const subteams = [
   {
     name: 'Hardware',
-    body: 'Fabrication, assembly and wiring. If it gets cut, drilled, bolted or crimped, it goes through hardware.',
+    body: 'Mechanical, fabrication, and electrical. If it gets cut, drilled, bolted, or wired, it goes through Hardware.',
   },
   {
     name: 'Design',
-    body: 'CAD and prototyping. Design turns strategy into parts that can actually be made in our shop.',
+    body: 'CAD and prototyping. Design turns strategy into parts we can make in our own shop.',
   },
   {
     name: 'Programming',
-    body: 'Robot code, controls and autonomous, plus side projects like our match-scouting app.',
+    body: 'Robot code, controls, and autonomous, plus tools like our match-scouting app.',
   },
   {
     name: 'Business',
-    body: 'Sponsorships, budget and the paperwork that keeps a team funded and registered.',
+    body: 'Sponsorships, grants, fundraising, and budget. Business keeps the team funded and moving.',
   },
   {
     name: 'Media',
-    body: 'Brand, photo, video and this website. Media makes sure the work gets seen.',
+    body: 'Brand, photo, video, this website, and award submissions. Media makes sure our story gets told.',
   },
   {
     name: 'Outreach',

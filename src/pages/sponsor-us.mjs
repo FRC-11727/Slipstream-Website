@@ -46,14 +46,13 @@ ${pageHero({
     <p class="note" data-reveal>Benefits for each tier are listed in the sponsorship packet below. You can direct your sponsorship to robot parts, workshop tools, or competition travel.</p>
     <div class="row" data-reveal>
       <a class="btn btn--solid" href="mailto:${team.email}?subject=Sponsoring%20SlipStream%2011727" data-magnet><span>Email ${team.email}</span>${icon.mail}</a>
-      ${btn('Open the sponsorship packet', links.sponsorPacket, { kind: 'line', external: true })}
     </div>
   </div>
 </section>
 
 <section class="sec" id="packet">
   <div class="wrap">
-    ${sectionHead({ no: '03', label: 'Sponsorship packet', title: 'Everything in one PDF' })}
+    ${sectionHead({ no: '03', label: 'Sponsorship packet', title: 'Explore sponsorship opportunities' })}
     <div class="embed embed--pdf-page" data-reveal>
       <iframe src="docs/sponsorship-brochure.pdf#page=2" title="Sponsorship brochure, page 2" loading="lazy"></iframe>
     </div>

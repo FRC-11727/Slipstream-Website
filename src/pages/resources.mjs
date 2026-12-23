@@ -14,7 +14,7 @@ const docs = [
   ['Technical binder', 'Design decisions, season by season', links.technicalBinder],
   ['One-pager', 'The team on a single sheet', links.onePager],
   ['Handbook', 'How the team runs, for students and parents', links.handbook],
-  ['Sponsorship packet', 'Tiers, benefits and how to give', links.sponsorPacket],
+  ['Sponsorship packet', 'Tiers, benefits and how to give', 'sponsor-us.html#packet', true],
 ];
 
 const common = [
