@@ -339,7 +339,7 @@ blockquote.band__q, .vision__q { max-width: 30ch; }
 .phero__title { font: 900 clamp(2.2rem, 1rem + 6.4vw, 6.2rem)/0.98 var(--display); text-transform: uppercase; margin-top: 26px; max-width: 14ch; letter-spacing: -0.01em; }
 .phero__title i { font-style: italic; }
 .phero__lead { font-size: clamp(1.1rem, 1rem + 0.6vw, 1.45rem); max-width: 46ch; margin-top: 26px; color: rgba(255, 255, 255, 0.9); }
-:is([data-page="team"], [data-page="join"], [data-page="contact"]) .phero__lead { max-width: none; }
+:is([data-page="team"], [data-page="join"], [data-page="contact"], [data-page="sponsor-us"], [data-page="impact"]) .phero__lead { max-width: none; }
 .phero__checker { top: auto; bottom: 0; clip-path: polygon(100% 0, 100% 100%, 0 100%); opacity: 0.9; }
 
 /* ── home: who ────────────────────────────────────────────── */
@@ -535,6 +535,8 @@ blockquote.band__q, .vision__q { max-width: 30ch; }
 
 /* ── home: thanks ─────────────────────────────────────────── */
 .thanks { padding-block: clamp(44px, 6vw, 88px); }
+.thanks .shead__title { max-width: none; font-size: clamp(0.95rem, 3.4vw, 3.6rem); white-space: nowrap; }
+@media (max-width: 360px) { .thanks .shead__title { white-space: normal; } }
 
 /* ── footer ───────────────────────────────────────────────── */
 .footer { background: var(--purple); color: #fff; padding: clamp(36px, 4.5vw, 60px) var(--gutter) 22px; position: relative; isolation: isolate; overflow: hidden; }

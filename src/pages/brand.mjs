@@ -12,7 +12,7 @@ ${pageHero({
   sector: 'Brand guidelines',
   crumbs: ['<a href="resources.html">Resources</a>'],
   title: 'Brand guidelines',
-  lead: 'How SlipStream looks, and how to keep it looking that way. Manual last updated 11/30/2026',
+  lead: 'How SlipStream looks, and how to keep it looking that way',
 })}
 
 <section class="sec" id="logo">

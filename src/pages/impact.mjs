@@ -21,7 +21,7 @@ const body = `
 ${pageHero({
   sector: 'Impact',
   title: 'Impact',
-  lead: 'We create momentum that extends beyond robotics into our local community.',
+  lead: 'We create momentum that extends beyond robotics into our local community',
 })}
 
 <section class="sec">
