@@ -41,6 +41,7 @@ Open <http://127.0.0.1:4321>. The site rebuilds automatically when you save a fi
 - [ ] Links and buttons work.
 - [ ] Images load.
 - [ ] It looks good on a phone. In your browser, press `F12`, then click the phone icon.
+- [ ] If you changed the home page calendar, check that the photo frame and caption line up at phone and desktop widths, and that you can reach the last event on a phone.
 - [ ] You didn't break other pages. Click around the site.
 
 Stop the server with `Ctrl + C`, then run a final build:

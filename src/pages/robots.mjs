@@ -8,22 +8,12 @@ ${pageHero({
   sector: 'Our robots',
   crumbs: ['<a href="about.html">About</a>'],
   title: 'Our robots',
-  lead: 'One finished, one on the bench, and a rookie-season robot that does not exist yet.',
+  lead: 'One finished, one on the bench, and a rookie-season robot that does not exist yet',
 })}
-
-<section class="sec" id="on-season">
-  <div class="wrap">
-    ${sectionHead({ no: '01', label: 'On-season robots', title: 'Coming soon' })}
-    <div class="soon" data-reveal>
-      <div class="soon__checker" aria-hidden="true"></div>
-      <p><b>2027</b> Our first official season robot starts at kickoff in January. This is where it will live.</p>
-    </div>
-  </div>
-</section>
 
 <section class="sec sec--mist" id="venturi">
   <div class="wrap">
-    ${sectionHead({ no: '02', label: '2026 off-season · Used at PNW Block Party', title: 'Venturi' })}
+    ${sectionHead({ no: '01', label: '2026 off-season · Used at PNW Block Party', title: 'Meet Venturi' })}
     <div class="split">
       <div>
         <p class="lede" data-reveal>Meet Venturi. We built this robot in three weeks, and it was the first robot we ever built.</p>
@@ -76,7 +66,7 @@ ${pageHero({
 
 <section class="sec" id="swervie">
   <div class="wrap">
-    ${sectionHead({ no: '03', label: '2026 off-season · In progress', title: 'Swerve Drive' })}
+    ${sectionHead({ no: '02', label: '2026 off-season · In progress', title: 'Swerve Drive' })}
     <div class="split split--flip">
       <figure class="frame" data-reveal="clip"><img src="img/photos/swervie-2.jpg" alt="A square swerve drive chassis with four modules on the workshop floor" loading="lazy"><figcaption>Four modules, one frame</figcaption></figure>
       <div>
@@ -100,6 +90,16 @@ ${pageHero({
             `<button type="button" class="gallery__item" data-reveal="clip" style="--d:${i * 0.05}s" data-full="img/photos/${f}"><img src="img/photos/${f}" alt="Swerve Drive chassis during assembly" loading="lazy"></button>`
         )
         .join('')}
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="on-season">
+  <div class="wrap">
+    ${sectionHead({ no: '03', label: 'On-season robots', title: 'Coming soon' })}
+    <div class="soon" data-reveal>
+      <div class="soon__checker" aria-hidden="true"></div>
+      <p><b>2027</b> Our first official season robot starts at kickoff in January. This is where it will live.</p>
     </div>
   </div>
 </section>

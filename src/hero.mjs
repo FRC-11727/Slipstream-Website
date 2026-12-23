@@ -2,7 +2,7 @@
 // wind-tunnel animation, the headline with "together" in a box, and the orange season band.
 import { btn, icon } from './layout.mjs';
 
-export const lead = `We are FRC Team 11727, SlipStream. A rookie team founded in 2026 at North Creek High School, learning from the drafts of those ahead of us so we can clear the path for whoever comes next.`;
+export const lead = `We are FRC Team 11727, SlipStream. A rookie team founded in 2026 at North Creek High School, learning from the drafts of those ahead of us so we can clear the path for whoever comes next`;
 
 export const ctas = (dark = false) =>
   `<div class="hv__cta">${btn('Join the team', 'join.html', { kind: dark ? 'light' : 'solid' })}${btn('Sponsor us', 'sponsor-us.html', { kind: dark ? 'ghost' : 'line' })}</div>`;

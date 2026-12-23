@@ -47,7 +47,7 @@ const valueRows = (list) =>
 
 export const valuesSection = `<section class="values" id="values">
   <div class="wrap">
-    ${sectionHead({ label: 'Core values', title: 'What drives us' })}
+    ${sectionHead({ label: 'Our Values', title: 'What drives us' })}
     <p class="values__lead" data-reveal>At SlipStream, our values shape how we think, build, and work together. They drive us to innovate, support one another, and accelerate as a team.</p>
     <div class="values__grid">
       <div class="values__col" data-reveal>

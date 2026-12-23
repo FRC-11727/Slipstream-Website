@@ -1,4 +1,4 @@
-import { team, links, allSponsors, progress } from '../data.mjs';
+import { team, links, allSponsors, progress, missionStatement } from '../data.mjs';
 import { btn, icon, sectionHead, esc, sponsorLogo, valuesSection } from '../layout.mjs';
 import { heroHTML } from '../hero.mjs';
 
@@ -16,8 +16,8 @@ export const rest = `
 <section class="who" id="who">
   <div class="who__bg" aria-hidden="true"><img src="img/photos/team-wide.jpg" alt="" loading="lazy" data-parallax="0.12"></div>
   <div class="wrap">
-    ${sectionHead({ title: 'A rookie team in <em>someone else’s draft</em> For now' })}
-    <p class="who__scrub" data-scrub>Our team brings the concept of slipstreams to life, proving that we move faster when we move together. With mentorship, teamwork, learning, and building, we create momentum that extends beyond robotics into our local community, empowering others in STEM to become inventors, engineers, and leaders.</p>
+    ${sectionHead({ title: 'A rookie team built the <em>momentum</em>' })}
+    <p class="who__scrub" data-scrub>Our team brings the concept of slipstreams to life, proving that we move faster when we move together. Through mentorship, teamwork, learning, and building, we create momentum that extends beyond robotics into our local community, empowering others in STEM to become inventors, engineers, and leaders.</p>
     <ul class="stats">
       ${stats
         .map(
@@ -39,7 +39,8 @@ export const rest = `
 <section class="vision">
   <div class="vision__checker" aria-hidden="true"></div>
   <div class="wrap vision__in">
-    <blockquote class="vision__q" data-split>Build a lasting foundation for engineering and leadership <em>from the ground up,</em> proving that a dedicated team can accelerate from a blank workshop to a competitive force.</blockquote>
+    <p class="kicker kicker--light">Our mission</p>
+    <blockquote class="vision__q" data-split>${missionStatement}</blockquote>
   </div>
 </section>
 
@@ -67,7 +68,7 @@ ${valuesSection}
         ${progress
           .map(
             (p, i) => `<div class="tl__slide" data-i="${i}">
-          ${p.img ? `<div class="stop__img${p.logo ? ' stop__img--logo stop__img--' + p.logo : ''}"><img src="img/${p.img.includes('/') ? p.img : 'photos/' + p.img}" alt=""${p.pos ? ` style="object-position:${p.pos}"` : ''} loading="lazy"></div>` : `<div class="stop__img stop__img--flag" aria-hidden="true"></div>`}
+          ${p.img ? `<div class="stop__img${p.logo ? ' stop__img--logo stop__img--' + p.logo : ''}${p.portrait ? ' stop__img--portrait' : ''}"><img src="img/${p.img.includes('/') ? p.img : 'photos/' + p.img}" alt=""${p.pos ? ` style="object-position:${p.pos}"` : ''} loading="lazy"></div>` : `<div class="stop__img stop__img--flag" aria-hidden="true"></div>`}
         </div>`
           )
           .join('')}
@@ -132,7 +133,7 @@ ${valuesSection}
   <div class="pitch__img" aria-hidden="true"><img src="img/photos/shop-1.jpg" alt="" loading="lazy" data-parallax="0.1"></div>
   <div class="pitch__panel">
     <h2 class="pitch__title" data-split>Become<br>a sponsor today</h2>
-    <p data-reveal>We started this year with a blank workshop. Every motor, every sheet of polycarbonate and every entry fee since then has come from someone who decided a brand-new team was worth backing.</p>
+    <p data-reveal>We started from scratch in summer 2026. Every motor, every sheet of polycarbonate and every entry fee since then has come from someone who decided a brand-new team was worth backing.</p>
     <p data-reveal>Running a robotics team is expensive. Your sponsorship helps us build competitive robots, purchase tools and materials, and fund travel to competitions, so that cost is never the reason a student at North Creek misses out on engineering.</p>
     <div class="pitch__cta" data-reveal>
       ${btn('Sponsorship options', 'sponsor-us.html', { kind: 'light' })}

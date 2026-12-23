@@ -17,6 +17,8 @@ export const team = {
   students: 40,
 };
 
+export const missionStatement = 'Build a lasting foundation for engineering and leadership, and become the team that <em>clears the path for others</em>.';
+
 export const links = {
   instagram: 'https://www.instagram.com/nchs_frc_11727/',
   youtube: 'https://www.youtube.com/channel/UCx779q-XjReOPcBhw8OPBbQ',
@@ -77,6 +79,7 @@ export const tiers = [
       { name: 'Best in Class', url: 'https://bestinclasseducation.com/locations/bothell/', logo: 'best-in-class.png' },
       { name: 'HEMA Real Estate', url: 'https://hemarealestate.com/', logo: 'hema-real-estate.png' },
       { name: 'State Farm - Rocio Luna-Culotti, Local Bothell Agent, 425-318-4143', url: 'tel:+14253184143', logo: 'state-farm.png' },
+      { name: 'TAP Plastics', url: 'https://www.tapplastics.com/', logo: 'tap-plastics.png' },
     ],
   },
   {
@@ -139,6 +142,7 @@ export const progress = [
     title: 'Summer training and infrastructure development',
     body: 'Gained hands-on robotics experience through training and mentorship from the FIRST community.',
     img: 'summer-training.jpg',
+    portrait: true,
     pos: '50% 30%',
   },
   {
@@ -146,6 +150,7 @@ export const progress = [
     title: 'Green flag',
     body: 'SlipStream is founded at North Creek High School. New team, new season, building from scratch.',
     img: 'out-meeting.jpg',
+    portrait: true,
   },
   {
     when: 'Sept 2026',
@@ -187,8 +192,8 @@ export const progress = [
   {
     when: 'Dec 2026',
     title: 'CAD Workshop',
-    body: 'A hands-on workshop to build and learn CAD skills.',
-    img: null,
+    body: 'A hands-on workshop to help elementary and middle school students build CAD skills.',
+    img: 'cad-workshop.png',
   },
   {
     when: 'Jan 2027',
