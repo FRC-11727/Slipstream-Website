@@ -17,13 +17,13 @@ const cadPhotos = [
 ];
 
 const body = `
-${impactHero('Mentorship', 'Helping younger students learn to code, design, and build')}
+${impactHero('Mentorship', 'Helping younger students learn to code, design, build, and present')}
 
 <section class="sec" id="fll-mentorship">
   <div class="wrap split">
     <div>
       ${sectionHead({ label: 'FIRST LEGO League', title: 'FLL mentorship' })}
-      <p class="lede" data-reveal>We mentor FIRST LEGO League teams, helping younger students plan missions, code their robots, and practice for judging. We teach them the same loop we live by: test, fail, improve.</p>
+      <p class="lede" data-reveal>Three FIRST LEGO League teams at our local YMCA received mentorship from SlipStream as they prepared for competition. Our students guided them through their Innovation Projects, from brainstorming ideas to creating presentation boards, while helping them refine robot designs and troubleshoot code.</p>
     </div>
     ${photoGrid(fllPhotos)}
   </div>
@@ -33,7 +33,7 @@ ${impactHero('Mentorship', 'Helping younger students learn to code, design, and 
   <div class="wrap split">
     <div>
       ${sectionHead({ label: 'Computer-aided design', title: 'CAD workshop' })}
-      <p class="lede" data-reveal>In our hands-on workshop, elementary and middle school students learned to sketch, shape, and assemble parts in CAD. It was their first step from an idea to a real design.</p>
+      <p class="lede" data-reveal>Our Design team introduced students in grades 4–8 to 3D modeling using Onshape. Through live demonstrations and one-on-one guidance, each student created their own 3D dog model and explored original ideas in an engineering design packet. For many, it was their first experience turning an idea into a digital design.</p>
     </div>
     ${photoGrid(cadPhotos)}
   </div>

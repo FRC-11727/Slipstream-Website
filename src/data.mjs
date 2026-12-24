@@ -276,7 +276,7 @@ export const communityEvents = [
     id: 'sustainamania',
     name: 'Bothell Sustainamania',
     tag: 'Community',
-    body: 'We set up a booth with our banner and robot and spent the day talking STEM with Bothell families.',
+    body: 'At Bothell Sustainamania, our team brought robotics and sustainability together through interactive games, educational posters, and hands-on activities. Children and parents explored how technology and engineering can contribute to a more sustainable future.',
     photos: [
       ['outreach/community/sustainamania/activity.jpg', 'Children drawing at the SlipStream activity table', 776 / 1035],
       ['outreach/community/sustainamania/booth.jpg', 'Visitors gathered around the Sustainamania booth', 4 / 3],
@@ -286,9 +286,9 @@ export const communityEvents = [
   },
   {
     id: 'rotary',
-    name: 'Rotary event',
+    name: 'Rotary Event',
     tag: 'Community',
-    body: 'Introducing SlipStream to local Rotary members and the people who make community projects happen.',
+    body: 'Our team introduced SlipStream to local Rotary members and business leaders, sharing the story behind North Creek High School’s first FRC team. The presentation highlighted our goals, ongoing projects, and how community partnerships help students develop engineering, teamwork, and leadership skills.',
     photos: [
       ['outreach/community/rotary/presentation.jpg', 'A SlipStream student speaking into a microphone at the Rotary event', 4 / 3],
       ['outreach/community/rotary/slides.jpg', 'SlipStream members presenting slides beside the team banner', 4 / 3],
@@ -298,9 +298,9 @@ export const communityEvents = [
   },
   {
     id: 'dandiya',
-    name: 'Dandiya event',
+    name: 'Dandiya Night',
     tag: 'Community',
-    body: 'Meeting families at a local Dandiya night and sharing what a rookie FRC team is building.',
+    body: 'An evening of music, dance, and cultural celebration became an opportunity to connect robotics with the community. Alongside fundraising efforts, our students shared their journey as a rookie FRC team and encouraged people from all backgrounds to explore STEM.',
     photos: [
       ['outreach/community/dandiya/booth.jpg', 'Visitors talking with volunteers at a Dandiya night booth', 3 / 4],
       ['outreach/community/dandiya/group.jpg', 'SlipStream members and volunteers gathered behind the Tiranga table', 4 / 3],
@@ -310,9 +310,9 @@ export const communityEvents = [
   },
   {
     id: 'beer-b-que',
-    name: 'Beer-B-que',
+    name: 'Beer-B-Que',
     tag: 'Community',
-    body: 'Robot demos and conversations with neighbors and local businesses.',
+    body: 'Live robot demonstrations sparked conversations with local families and businesses. Showcasing our robot in action gave students an opportunity to explain their engineering decisions, share their experiences, and connect with the community that supports them.',
     photos: [
       ['outreach/community/beer-b-que/demo.jpg', 'Visitors watching a robot demonstration at Beer-B-que', 4 / 3],
       ['outreach/community/beer-b-que/booth.jpg', 'SlipStream students beside the team banner and robot at the outdoor booth', 4 / 3],
@@ -324,26 +324,26 @@ export const communityEvents = [
 
 export const districtEvents = [
   {
-    id: 'first-day',
-    name: 'NCHS first day back',
+    id: 'jag-day',
+    name: 'Jag Day',
     tag: 'Northshore SD',
-    body: 'Welcoming students back to campus and introducing North Creek to its first FRC team.',
+    body: 'As the school year wrapped up, SlipStream gave students a first look at the FIRST Robotics Competition (FRC). For incoming Jaguars, it was an early chance to meet the team, ask questions, and picture themselves building a robot at North Creek High School.',
     photos: [
       ['outreach/school/first-day/banner.jpg', 'Two students beside the SlipStream banner and NCHS robotics display', 4 / 3],
       ['outreach/school/first-day/welcome.jpg', 'Students holding yellow balls above the robotics welcome table', 4 / 3],
       ['outreach/school/first-day/selfie.jpg', 'SlipStream members taking a group selfie in the courtyard', 4 / 3],
-      ['outreach/school/out-trifold.jpg', 'Team members behind the NCHS FRC trifold on the first day back', 4 / 3],
+      ['outreach/school/out-trifold.jpg', 'Team members behind the NCHS FRC trifold on Jag Day', 4 / 3],
     ],
   },
   {
-    id: 'jag-day',
-    name: 'Jag Day / Jumpstart',
+    id: 'jag-jumpstart',
+    name: 'Jag Jumpstart',
     tag: 'Northshore SD',
-    body: 'Meeting incoming Jaguars outside the Jaguar Café and showing them what FRC looks like.',
+    body: 'Outside the Jaguar Café, our team welcomed students back to campus and introduced them to SlipStream, North Creek’s first FRC team. From designing and programming robots to managing the team’s business and creating media, we showed students how their interests could fit into robotics.',
     photos: [
-      ['outreach/school/jag-day/team.jpg', 'SlipStream students posing beside the NCHS robotics display on Jag Day', 1553 / 1035],
+      ['outreach/school/jag-day/team.jpg', 'SlipStream students posing beside the NCHS robotics display at Jag Jumpstart', 1553 / 1035],
       ['outreach/school/jag-day/welcome.jpg', 'Team members talking with a visitor outside the Jaguar Café', 1553 / 1035],
-      ['outreach/school/jag-day/setup.jpg', 'Students setting up chairs beside the Jag Day table', 1553 / 1035],
+      ['outreach/school/jag-day/setup.jpg', 'Students setting up chairs beside the Jag Jumpstart table', 1553 / 1035],
       ['outreach/school/out-jagcafe.jpg', 'SlipStream students behind the purple team banner at the Jaguar Café', 4 / 3],
     ],
   },

@@ -70,7 +70,7 @@ ${pageHero({
   <div class="wrap">
     ${sectionHead({ no: '02', label: '2026 off-season · In progress', title: 'Swerve Drive' })}
     <div class="split split--flip">
-      <figure class="frame" data-reveal="clip"><img src="img/photos/robots/swervie/swervie-2.jpg" alt="A square swerve drive chassis with four modules on the workshop floor" loading="lazy"><figcaption>Four modules, one frame</figcaption></figure>
+      <figure class="frame" data-reveal="clip"><img src="img/photos/robots/swervie/swerve-wiring.jpg" alt="Swerve Drive chassis with four corner modules and exposed wiring across the frame" loading="lazy"><figcaption>Four modules, one frame</figcaption></figure>
       <div>
         <p class="lede" data-reveal>Our first swerve drivetrain.</p>
         <p data-reveal>We assembled the swerve modules, cut tubes, and gathered everything except the motors needed for swerve, including a Pigeon 2.0, CANivore and CANcoders.</p>
