@@ -35,7 +35,7 @@ ${pageHero({
   lead: 'Shared acceleration of knowledge. What we learn, we publish',
 })}
 
-<section class="sec sec--mist">
+<section class="sec">
   <div class="wrap rcols">
     ${resourceCategories.map(card).join('')}
   </div>

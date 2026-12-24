@@ -14,7 +14,7 @@ const sponsorChips = (duplicate) => allSponsors.map((s) => sponsorLogo(s, 'logo-
 
 export const rest = `
 <section class="who" id="who">
-  <div class="who__bg" aria-hidden="true"><img src="img/photos/team-wide.jpg" alt="" loading="lazy" data-parallax="0.12"></div>
+  <div class="who__bg" aria-hidden="true"><img src="img/photos/team/team-wide.jpg" alt="" loading="lazy" data-parallax="0.12"></div>
   <div class="wrap">
     ${sectionHead({ title: 'A rookie team built the <em>momentum</em>' })}
     <p class="who__scrub" data-scrub>Our team brings the concept of slipstreams to life, proving that we move faster when we move together. Through mentorship, teamwork, learning, and building, we create momentum that extends beyond robotics into our local community, empowering others in STEM to become inventors, engineers, and leaders.</p>
@@ -68,7 +68,7 @@ ${valuesSection}
         ${progress
           .map(
             (p, i) => `<div class="tl__slide" data-i="${i}">
-          ${p.img ? `<div class="stop__img${p.logo ? ' stop__img--logo stop__img--' + p.logo : ''}${p.portrait ? ' stop__img--portrait' : ''}"><img src="img/${p.img.includes('/') ? p.img : 'photos/' + p.img}" alt=""${p.pos ? ` style="object-position:${p.pos}"` : ''} loading="lazy"></div>` : `<div class="stop__img stop__img--flag" aria-hidden="true"></div>`}
+          ${p.img ? `<div class="stop__img${p.logo ? ' stop__img--logo stop__img--' + p.logo : ''}${p.portrait ? ' stop__img--portrait' : ''}"><img src="img/${p.img.startsWith('brand/') ? p.img : 'photos/' + p.img}" alt=""${p.pos ? ` style="object-position:${p.pos}"` : ''} loading="lazy"></div>` : `<div class="stop__img stop__img--flag" aria-hidden="true"></div>`}
         </div>`
           )
           .join('')}
@@ -100,10 +100,10 @@ ${valuesSection}
   </div>
   <div class="doors__grid">
     ${[
-      ['Students', 'Learn teamwork, design, CAD, machining, programming, business and more. No experience required.', 'Join us', 'join.html', 'team-bumpers.jpg'],
-      ['Mentors', 'Help teach and inspire our students, whatever your background or experience.', 'Mentor with us', 'join.html#mentors', 'bp-pit-1.jpg'],
-      ['Sponsors', 'Sponsoring a rookie team puts tools, parts and travel within reach of students who are ready to build.', 'Become a sponsor', 'sponsor-us.html', 'team-presenting.jpg'],
-      ['Resources', 'Brand guidelines, documentation and the links we use every week, open to everyone.', 'Browse resources', 'resources.html', 'out-board.jpg'],
+      ['Students', 'Learn teamwork, design, CAD, machining, programming, business and more. No experience required.', 'Join us', 'join.html', 'team/team-bumpers.jpg'],
+      ['Mentors', 'Help teach and inspire our students, whatever your background or experience.', 'Mentor with us', 'join.html#mentors', 'events/block-party/bp-pit-1.jpg'],
+      ['Sponsors', 'Sponsoring a rookie team puts tools, parts and travel within reach of students who are ready to build.', 'Become a sponsor', 'sponsor-us.html', 'team/team-presenting.jpg'],
+      ['Resources', 'Brand guidelines, documentation and the links we use every week, open to everyone.', 'Browse resources', 'resources.html', 'outreach/community/out-board.jpg'],
     ]
       .map(
         ([t, d, cta, href, img], i) => `<a class="door" href="${href}" data-reveal="clip" style="--d:${i * 0.07}s">
@@ -130,7 +130,7 @@ ${valuesSection}
 </section>
 
 <section class="pitch" id="sponsor">
-  <div class="pitch__img" aria-hidden="true"><img src="img/photos/shop-1.jpg" alt="" loading="lazy" data-parallax="0.1"></div>
+  <div class="pitch__img" aria-hidden="true"><img src="img/photos/shop/shop-1.jpg" alt="" loading="lazy" data-parallax="0.1"></div>
   <div class="pitch__panel">
     <h2 class="pitch__title" data-split>Become<br>a sponsor today</h2>
     <p data-reveal>We started from scratch in summer 2026. Every motor, every sheet of polycarbonate and every entry fee since then has come from someone who decided a brand-new team was worth backing.</p>

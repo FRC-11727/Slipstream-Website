@@ -250,7 +250,7 @@ export function page({ slug, title, description, body, home = false, head = '', 
 <meta name="theme-color" content="#240099">
 <meta property="og:title" content="${esc(full)}">
 <meta property="og:description" content="${esc(description)}">
-<meta property="og:image" content="img/photos/team-blockparty.jpg">
+<meta property="og:image" content="img/photos/team/team-blockparty.jpg">
 <meta property="og:type" content="website">
 <link rel="icon" type="image/png" sizes="48x48" href="img/brand/favicon-48.png">
 <link rel="apple-touch-icon" href="img/brand/favicon-180.png">

@@ -17,7 +17,7 @@ ${pageHero({
       <p data-reveal>By constantly improving ourselves and our peers, we are turning setbacks into speed. Though we are currently rookies learning from the drafts of those before us, our goal is to become the leaders who clear the path ahead and help others around us.</p>
     </div>
     <figure class="frame" data-reveal="clip">
-      <img src="img/photos/team-blockparty.jpg" alt="The SlipStream team gathered around their robot at PNW Block Party" loading="lazy">
+      <img src="img/photos/team/team-blockparty.jpg" alt="The SlipStream team gathered around their robot at PNW Block Party" loading="lazy">
       <figcaption>The team with Venturi at PNW Block Party</figcaption>
     </figure>
   </div>
@@ -34,7 +34,7 @@ ${pageHero({
 <section class="sec">
   <div class="wrap split split--flip">
     <figure class="frame" data-reveal="clip">
-      <img src="img/photos/shop-2.jpg" alt="Students working on electronics and laptops around a workshop table" loading="lazy">
+      <img src="img/photos/shop/shop-2.jpg" alt="Students working on electronics and laptops around a workshop table" loading="lazy">
       <figcaption>Build night in the workshop</figcaption>
     </figure>
     <div>

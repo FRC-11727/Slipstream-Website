@@ -1,14 +1,13 @@
 import { communityEvents } from '../data.mjs';
 import { impactHero, impactRows } from '../impact.mjs';
-import { btn, sectionHead } from '../layout.mjs';
+import { btn } from '../layout.mjs';
 
 const body = `
 ${impactHero('Community', 'We bring robotics beyond the workshop and into our community')}
 
-<section class="sec sec--mist" id="community">
+<section class="sec" id="community">
   <div class="wrap">
-    ${sectionHead({ label: 'Community events', title: 'Out in Bothell' })}
-    ${impactRows(communityEvents)}
+    ${impactRows(communityEvents, 'h2')}
   </div>
 </section>
 

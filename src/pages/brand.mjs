@@ -30,7 +30,7 @@ ${pageHero({
   </div>
 </section>
 
-<section class="sec sec--mist" id="logo">
+<section class="sec" id="logo">
   <div class="wrap">
     ${sectionHead({ label: 'Logo rationale', title: 'Every part means something' })}
     <div class="split">
@@ -74,7 +74,7 @@ ${pageHero({
   </div>
 </section>
 
-<section class="sec sec--mist" id="naming">
+<section class="sec" id="naming">
   <div class="wrap">
     ${sectionHead({ label: 'Naming guidelines', title: 'How to write our name' })}
     <p data-reveal>Always write FRC Team 11727’s name as <b>SlipStream</b>, with both S’s capitalized.</p>
@@ -109,7 +109,7 @@ ${pageHero({
   </div>
 </section>
 
-<section class="sec sec--mist" id="colour">
+<section class="sec" id="colour">
   <div class="wrap">
     ${sectionHead({ label: 'Brand colors', title: 'The SlipStream effect' })}
     <p class="lede" data-reveal><b>Guided momentum:</b> the energy of <b style="color:var(--orange-ink)">orange</b> meets the precision of <b style="color:var(--teal-ink)">cyan</b>.</p>
@@ -147,7 +147,7 @@ ${pageHero({
   </div>
 </section>
 
-<section class="sec sec--mist" id="favicon">
+<section class="sec" id="favicon">
   <div class="wrap split split--flip">
     <div class="fav-stage" data-reveal="clip">
       <img src="img/brand/favicon-512.png" alt="SlipStream favicon, a single orange S" loading="lazy">

@@ -15,7 +15,7 @@
 @keyframes hv-up { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: none; } }
 
 /* ── Hero ──────────────────────────────────────────── */
-.hA { background: var(--mist); padding-top: calc(var(--header) + clamp(14px, 2.6vh, 32px)); }
+.hA { padding-top: calc(var(--header) + clamp(14px, 2.6vh, 32px)); }
 .hA__wrap { position: relative; width: min(100% - var(--gutter) * 2, 1440px); margin-inline: auto; }
 /* narrower than the text row below it, so the photos get cropped less */
 .hA__stage { position: relative; width: min(100%, 1180px); margin-inline: auto; }

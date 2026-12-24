@@ -14,13 +14,13 @@ export const band = `<div class="hv-band" aria-hidden="true"><div class="hv-band
 
 // Hero carousel: crossfades every 5 seconds. `pos` frames each photo in the very wide slanted box.
 const slides = [
-  { img: 'team-wide-xl.jpg', w: 1600, h: 752, pos: '50% 62%', alt: 'The SlipStream team gathered around their robot at PNW Block Party' },
+  { img: 'team/team-wide-xl.jpg', w: 1600, h: 752, pos: '50% 62%', alt: 'The SlipStream team gathered around their robot at PNW Block Party' },
   // hero-*.jpg are wide crops made for this box
-  { img: 'hero-stands.jpg', w: 912, h: 380, pos: '50% 50%', alt: 'SlipStream members in the stands holding the team flag' },
-  { img: 'team-pit.jpg', w: 1600, h: 1200, pos: '50% 42%', alt: 'The SlipStream team in safety glasses at their pit beside the team banner' },
-  { img: 'hero-bumpers.jpg', w: 1600, h: 687, pos: '50% 30%', alt: 'Three SlipStream students with the 11727 bumpers they made' },
-  { img: 'venturi-lit.jpg', w: 1024, h: 576, pos: '50% 55%', alt: 'Venturi, our first robot, with its red 11727 bumpers and signal light on' },
-  { img: 'hero-booth.jpg', w: 1110, h: 500, pos: '50% 40%', alt: 'SlipStream students at an outreach booth beside the team banner' },
+  { img: 'home/hero/hero-stands.jpg', w: 912, h: 380, pos: '50% 50%', alt: 'SlipStream members in the stands holding the team flag' },
+  { img: 'team/team-pit.jpg', w: 1600, h: 1200, pos: '50% 42%', alt: 'The SlipStream team in safety glasses at their pit beside the team banner' },
+  { img: 'home/hero/hero-bumpers.jpg', w: 1600, h: 687, pos: '50% 30%', alt: 'Three SlipStream students with the 11727 bumpers they made' },
+  { img: 'robots/venturi/venturi-lit.jpg', w: 1024, h: 576, pos: '50% 55%', alt: 'Venturi, our first robot, with its red 11727 bumpers and signal light on' },
+  { img: 'home/hero/hero-booth.jpg', w: 1110, h: 500, pos: '50% 40%', alt: 'SlipStream students at an outreach booth beside the team banner' },
 ];
 // Only the first photo loads with the page; the rest wait (data-src) until the page has finished
 // loading, so they don't slow down the first view. Hidden photos are aria-hidden so screen

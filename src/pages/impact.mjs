@@ -1,14 +1,31 @@
 import { communityEvents, districtEvents } from '../data.mjs';
-import { impactHero } from '../impact.mjs';
+import { impactHero, photoGrid } from '../impact.mjs';
 import { sectionHead } from '../layout.mjs';
+
+const fllPhotos = [
+  ['mentorship/fll/fll-3.jpg', 'SlipStream mentors and FLL students running LEGO robot missions on the competition mat'],
+  ['mentorship/fll/fll-1.jpg', 'SlipStream mentor helping a young FLL student code a LEGO robot on a tablet beside the competition mat'],
+  ['mentorship/fll/fll-2.jpg', 'SlipStream mentor guiding FLL students as they research their innovation project at a computer'],
+  ['mentorship/fll/fll-4.jpg', 'FLL innovation project trifold board on pollution and stopping poaching'],
+];
+
+const cadPhotos = [
+  ['mentorship/cad-workshop/cad-1.jpg', 'Four SlipStream presenters beside the CAD workshop displays', 3 / 2],
+  ['mentorship/cad-workshop/cad-3.jpg', 'Students working on laptops during the CAD workshop', 3 / 2],
+  ['mentorship/cad-workshop/cad-4.jpg', 'Two monitors showing the SlipStream CAD workshop title slide', 3 / 2],
+  ['mentorship/cad-workshop/cad-2.jpg', 'A 3D printer bed with a small container and printed parts', 4 / 3],
+];
 
 const body = `
 ${impactHero('Mentorship', 'Helping younger students learn to code, design, and build')}
 
-<section class="sec sec--mist" id="fll-mentorship">
-  <div class="wrap narrow-wrap">
-    ${sectionHead({ label: 'FIRST LEGO League', title: 'FLL mentorship' })}
-    <p class="lede" data-reveal>We mentor FIRST LEGO League teams, helping younger students plan missions, code their robots, and practice for judging. We teach them the same loop we live by: test, fail, improve.</p>
+<section class="sec" id="fll-mentorship">
+  <div class="wrap split">
+    <div>
+      ${sectionHead({ label: 'FIRST LEGO League', title: 'FLL mentorship' })}
+      <p class="lede" data-reveal>We mentor FIRST LEGO League teams, helping younger students plan missions, code their robots, and practice for judging. We teach them the same loop we live by: test, fail, improve.</p>
+    </div>
+    ${photoGrid(fllPhotos)}
   </div>
 </section>
 
@@ -18,9 +35,7 @@ ${impactHero('Mentorship', 'Helping younger students learn to code, design, and 
       ${sectionHead({ label: 'Computer-aided design', title: 'CAD workshop' })}
       <p class="lede" data-reveal>In our hands-on workshop, elementary and middle school students learned to sketch, shape, and assemble parts in CAD. It was their first step from an idea to a real design.</p>
     </div>
-    <figure class="frame" data-reveal="clip">
-      <img src="img/photos/cad-workshop.png" alt="SlipStream students beside two monitors displaying their CAD workshop slides" loading="lazy">
-    </figure>
+    ${photoGrid(cadPhotos)}
   </div>
 </section>
 `;

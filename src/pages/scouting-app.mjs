@@ -4,7 +4,7 @@ import { sectionHead } from '../layout.mjs';
 const body = `
 ${impactHero('Scouting app', 'Helping teams study robot movements from match video')}
 
-<section class="sec sec--mist" id="scouting">
+<section class="sec" id="scouting">
   <div class="wrap split">
     <div>
       ${sectionHead({ label: 'For other teams · In progress', title: 'A scouting app that watches the match for you' })}
