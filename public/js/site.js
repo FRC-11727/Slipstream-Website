@@ -217,10 +217,10 @@
     dlg.className = 'lightbox';
     dlg.innerHTML = '<button type="button" autofocus>Close ✕</button><img alt="">';
     document.body.appendChild(dlg);
-    const img = $('img', dlg);
     let idx = 0;
     const show = (i) => {
       idx = (i + items.length) % items.length;
+      const img = $('img', dlg);
       const clone = img.cloneNode(); // restart the wipe animation
       clone.src = items[idx].dataset.full; clone.alt = $('img', items[idx]).alt;
       img.replaceWith(clone);

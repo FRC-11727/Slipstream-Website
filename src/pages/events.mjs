@@ -26,12 +26,12 @@ ${pageHero({
   </div>
 </section>
 
-<section class="sec sec--mist event" id="bordie">
+<section class="sec event" id="bordie">
   <div class="wrap">
     ${sectionHead({ no: '01', label: 'Hosted by Robototes, 2412', title: 'Bordie Blast' })}
     <div class="split split--flip">
       <figure class="frame" data-reveal="clip">
-        <img src="img/photos/bordie-gravi.jpg" alt="Robot 9988 Gravi-T-Rex on its cart" loading="lazy">
+        <img src="img/photos/events/bordie-blast/bordie-gravi.jpg" alt="Robot 9988 Gravi-T-Rex on its cart" loading="lazy">
         <figcaption>9988 Gravi-T-Rex</figcaption>
       </figure>
       <div>
@@ -42,12 +42,12 @@ ${pageHero({
       </div>
     </div>
     ${gallery([
-      ['bordie-gym.jpg', 'The competition gym packed with teams'],
-      ['bordie-9988.jpg', 'Drive team carrying game pieces next to robot 9988'],
-      ['bordie-field.jpg', 'The field and scoreboard seen from the queue'],
-      ['bordie-stands.jpg', 'Team members seated in the stands'],
-      ['bordie-crew.jpg', 'SlipStream members together in the bleachers'],
-      ['bordie-pit.jpg', 'Pit area during the event'],
+      ['events/bordie-blast/bordie-gym.jpg', 'The competition gym packed with teams'],
+      ['events/bordie-blast/bordie-9988.jpg', 'Drive team carrying game pieces next to robot 9988'],
+      ['events/bordie-blast/bordie-field.jpg', 'The field and scoreboard seen from the queue'],
+      ['events/bordie-blast/bordie-stands.jpg', 'Team members seated in the stands'],
+      ['events/bordie-blast/bordie-crew.jpg', 'SlipStream members together in the bleachers'],
+      ['events/bordie-blast/bordie-pit.jpg', 'Pit area during the event'],
     ])}
   </div>
 </section>
@@ -63,27 +63,27 @@ ${pageHero({
         <p class="note" data-reveal>Search for team <b>9450</b> on The Blue Alliance to see the matches.</p>
       </div>
       <figure class="frame" data-reveal="clip">
-        <img src="img/photos/gg-9450.jpg" alt="Team 9450's robot on its cart in the pits" loading="lazy">
+        <img src="img/photos/events/girls-gen/gg-9450.jpg" alt="Team 9450's robot on its cart in the pits" loading="lazy">
         <figcaption>Team 9450’s robot in the pits</figcaption>
       </figure>
     </div>
     ${gallery([
-      ['gg-queue.jpg', 'Teams lined up at the edge of the field'],
-      ['gg-field.jpg', 'A match in progress seen from the stands'],
-      ['gg-arena.jpg', 'The arena before matches'],
-      ['gg-gym.jpg', 'Field and pits in the gym'],
-      ['gg-score.jpg', 'The match scoreboard'],
-      ['gg-duo.jpg', 'Two SlipStream members in event shirts'],
+      ['events/girls-gen/gg-queue.jpg', 'Teams lined up at the edge of the field'],
+      ['events/girls-gen/gg-field.jpg', 'A match in progress seen from the stands'],
+      ['events/girls-gen/gg-arena.jpg', 'The arena before matches'],
+      ['events/girls-gen/gg-gym.jpg', 'Field and pits in the gym'],
+      ['events/girls-gen/gg-score.jpg', 'The match scoreboard'],
+      ['events/girls-gen/gg-duo.jpg', 'Two SlipStream members in event shirts'],
     ])}
   </div>
 </section>
 
-<section class="sec sec--mist event" id="block-party">
+<section class="sec event" id="block-party">
   <div class="wrap">
     ${sectionHead({ no: '03', label: 'Hosted by 2910 Jack in the Bot', title: 'PNW Block Party' })}
     <div class="split split--flip">
       <figure class="frame" data-reveal="clip">
-        <img src="img/photos/team-blockparty.jpg" alt="SlipStream team photo on the field carpet with Venturi" loading="lazy">
+        <img src="img/photos/team/team-blockparty.jpg" alt="SlipStream team photo on the field carpet with Venturi" loading="lazy">
         <figcaption>Team photo after matches</figcaption>
       </figure>
       <div>
@@ -94,11 +94,11 @@ ${pageHero({
       </div>
     </div>
     ${gallery([
-      ['bp-stands.jpg', 'SlipStream members in the stands holding a team banner'],
-      ['bp-pit-1.jpg', 'Team members working on the robot in the pit'],
-      ['bp-pit-2.jpg', 'Venturi being carried to the field'],
-      ['bp-pit-3.jpg', 'Mentor and students checking the robot in the pit'],
-      ['bp-stands-tall.jpg', 'View of the crowd from the stands'],
+      ['events/block-party/bp-stands.jpg', 'SlipStream members in the stands holding a team banner'],
+      ['events/block-party/bp-pit-1.jpg', 'Team members working on the robot in the pit'],
+      ['events/block-party/bp-pit-2.jpg', 'Venturi being carried to the field'],
+      ['events/block-party/bp-pit-3.jpg', 'Mentor and students checking the robot in the pit'],
+      ['events/block-party/bp-stands-tall.jpg', 'View of the crowd from the stands'],
     ])}
   </div>
 </section>

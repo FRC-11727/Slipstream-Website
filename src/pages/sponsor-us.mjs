@@ -23,14 +23,14 @@ ${pageHero({
     </div>
     <figure class="frame" data-reveal="clip">
       <div class="sponsor-team-photo">
-        <img src="img/photos/team.png" alt="SlipStream students posing with a robot in a gym" loading="lazy">
+        <img src="img/photos/team/team.png" alt="SlipStream students posing with a robot in a gym" loading="lazy">
       </div>
       <figcaption>SlipStream team photo</figcaption>
     </figure>
   </div>
 </section>
 
-<section class="sec sec--mist" id="tiers">
+<section class="sec" id="tiers">
   <div class="wrap">
     ${sectionHead({ no: '02', label: 'Become a sponsor', title: 'Six places on the grid' })}
     <ul class="ladder">
@@ -61,7 +61,7 @@ ${pageHero({
   </div>
 </section>
 
-<section class="sec sec--mist" id="other">
+<section class="sec" id="other">
   <div class="wrap">
     ${sectionHead({ no: '04', label: 'Other ways to give', title: 'Everyone can fuel our journey' })}
     <div class="ways">

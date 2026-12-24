@@ -34,18 +34,58 @@ export const links = {
   mapEmbed:
     'https://maps-api-ssl.google.com/maps?hl=en-US&ll=47.824257,-122.182776&output=embed&q=47.824395,-122.182788&z=16',
   firstInspires: 'https://www.firstinspires.org/robotics/frc',
+  github: 'https://github.com/orgs/FRC-11727/repositories',
   // Not published yet — fill these in and the "Coming soon" tags disappear.
   store: null,
-  github: null,
   technicalBinder: null,
   onePager: null,
   handbook: null,
+  safetyGuidelines: null,
   bumperLearnings: null,
-  brandManualPdf: null,
   revWishlist: null,
   mentorForm: null,
   newsletter: null,
 };
+
+// Resource rows: title, description, URL (null for Coming soon), and true for internal links.
+export const resourceCategories = [
+  {
+    title: 'On the Grid',
+    subtitle: 'Discover FIRST & SlipStream',
+    items: [
+      ['What is FIRST', 'The program behind it all.', 'first.html', true],
+      ['FIRST Robotics Competition', 'firstinspires.org', links.firstInspires],
+      ['One-pager', 'The team on a single sheet', links.onePager],
+    ],
+  },
+  {
+    title: 'Team Essentials',
+    subtitle: 'Guidelines & policies',
+    items: [
+      ['Handbook', 'How the team runs, for students and parents', links.handbook],
+      ['Safety guidelines', 'How to stay safe in the shop and at competitions', links.safetyGuidelines],
+      ['Brand guidelines', 'The SlipStream Signature', 'brand.html', true],
+    ],
+  },
+  {
+    title: 'Behind the Build',
+    subtitle: 'Engineering & knowledge sharing',
+    items: [
+      ['GitHub', 'Robot code and the scouting app', links.github],
+      ['Technical binder', 'Design decisions, season by season', links.technicalBinder],
+      ['Learnings: Bumpers', 'What we figured out building our first set', links.bumperLearnings],
+    ],
+  },
+  {
+    title: 'Fuel Our Journey',
+    subtitle: 'Sponsorship & support',
+    items: [
+      ['Sponsorship packet', 'Tiers, benefits and how to give', 'sponsor-us.html#packet', true],
+      ['Amazon wishlist', 'Send a tool or part directly', links.amazonWishlist],
+      ['WCP wishlist', 'West Coast Products parts, with reasons', links.wcpWishlist],
+    ],
+  },
+];
 
 // Sponsor tiers, top of the grid first. `logo` is a file in public/img/sponsors/.
 export const tiers = [
@@ -141,7 +181,7 @@ export const progress = [
     when: 'July – August 2026',
     title: 'Summer training and infrastructure development',
     body: 'Gained hands-on robotics experience through training and mentorship from the FIRST community.',
-    img: 'summer-training.jpg',
+    img: 'team/summer-training.jpg',
     portrait: true,
     pos: '50% 30%',
   },
@@ -149,51 +189,51 @@ export const progress = [
     when: '2026',
     title: 'Green flag',
     body: 'SlipStream is founded at North Creek High School. New team, new season, building from scratch.',
-    img: 'out-meeting.jpg',
+    img: 'team/out-meeting.jpg',
     portrait: true,
   },
   {
     when: 'Sept 2026',
     title: 'Tryouts',
     body: 'Hardware, design, programming, business, media and outreach. No robotics experience required.',
-    img: 'tryouts.jpg',
+    img: 'team/tryouts.jpg',
   },
   {
     when: 'Fall 2026',
     title: 'Venturi',
     body: 'Our first robot ever, built in three weeks from a kitbot and then re-motored, re-geared and netted.',
-    img: 'venturi-lit.jpg',
+    img: 'robots/venturi/venturi-lit.jpg',
     href: 'robots.html#venturi',
   },
   {
     when: 'Oct 2026 · Off-season',
     title: 'PNW Block Party',
     body: 'Our first competition with our own robot. We brought Venturi, the first robot we ever built, to the event hosted by 2910 Jack in the Bot.',
-    img: 'team-blockparty.jpg',
+    img: 'team/team-blockparty.jpg',
     href: 'events.html#block-party',
     sides: [
-      { title: 'Bordie Blast', note: 'Drive crew on 9988 Gravi-Tee-Rex, 4th-seed playoffs', img: 'bordie-gravi.jpg', href: 'events.html#bordie' },
-      { title: 'Girls Gen', note: 'Shadowed Team 9450 in the pits', img: 'gg-queue.jpg', href: 'events.html#girls-gen' },
+      { title: 'Bordie Blast', note: 'Drive crew on 9988 Gravi-Tee-Rex, 4th-seed playoffs', img: 'events/bordie-blast/bordie-gravi.jpg', href: 'events.html#bordie' },
+      { title: 'Girls Gen', note: 'Shadowed Team 9450 in the pits', img: 'events/girls-gen/gg-queue.jpg', href: 'events.html#girls-gen' },
     ],
   },
   {
     when: 'Nov 2026',
     title: 'Swerve Drive',
     body: 'Swerve modules assembled, tubes cut, electronics in hand. Krakens and a bellypan are next.',
-    img: 'swerve-chassis.jpg',
+    img: 'robots/swervie/swerve-chassis.jpg',
     href: 'robots.html#swervie',
   },
   {
     when: 'Dec 2026',
     title: 'Mock Kickoff',
     body: 'A full rehearsal of kickoff day, so we are ready when the real game is revealed.',
-    img: 'mockkickoff.png',
+    img: 'shop/mockkickoff.png',
   },
   {
     when: 'Dec 2026',
     title: 'CAD Workshop',
     body: 'A hands-on workshop to help elementary and middle school students build CAD skills.',
-    img: 'cad-workshop.png',
+    img: 'mentorship/cad-workshop/cad-workshop.png',
   },
   {
     when: 'Jan 2027',
@@ -236,59 +276,75 @@ export const communityEvents = [
     id: 'sustainamania',
     name: 'Bothell Sustainamania',
     tag: 'Community',
-    body: 'We set up a booth with our banner and robot and spent the day talking STEM with Bothell families.',
-    img: 'out-banner.jpg',
+    body: 'At Bothell Sustainamania, our team brought robotics and sustainability together through interactive games, educational posters, and hands-on activities. Children and parents explored how technology and engineering can contribute to a more sustainable future.',
+    photos: [
+      ['outreach/community/sustainamania/activity.jpg', 'Children drawing at the SlipStream activity table', 776 / 1035],
+      ['outreach/community/sustainamania/booth.jpg', 'Visitors gathered around the Sustainamania booth', 4 / 3],
+      ['outreach/community/sustainamania/team.jpg', 'SlipStream students standing beside their team banner', 4 / 3],
+      ['outreach/community/sustainamania/poster.jpg', 'SlipStream display about electronics recycling and sustainable robotics', 4 / 3],
+    ],
   },
   {
     id: 'rotary',
-    name: 'Rotary event',
+    name: 'Rotary Event',
     tag: 'Community',
-    body: 'Introducing SlipStream to local Rotary members and the people who make community projects happen.',
-    img: 'out-barrels.jpg',
+    body: 'Our team introduced SlipStream to local Rotary members and business leaders, sharing the story behind North Creek High School’s first FRC team. The presentation highlighted our goals, ongoing projects, and how community partnerships help students develop engineering, teamwork, and leadership skills.',
+    photos: [
+      ['outreach/community/rotary/presentation.jpg', 'A SlipStream student speaking into a microphone at the Rotary event', 4 / 3],
+      ['outreach/community/rotary/slides.jpg', 'SlipStream members presenting slides beside the team banner', 4 / 3],
+      ['outreach/community/rotary/team.jpg', 'SlipStream students posing with their banner at the Rotary event', 4 / 3],
+      ['outreach/community/out-barrels.jpg', 'SlipStream students and a guest standing in front of the Rotary presentation display', 4 / 3],
+    ],
   },
   {
     id: 'dandiya',
-    name: 'Dandiya event',
+    name: 'Dandiya Night',
     tag: 'Community',
-    body: 'Meeting families at a local Dandiya night and sharing what a rookie FRC team is building.',
-    img: null,
+    body: 'An evening of music, dance, and cultural celebration became an opportunity to connect robotics with the community. Alongside fundraising efforts, our students shared their journey as a rookie FRC team and encouraged people from all backgrounds to explore STEM.',
+    photos: [
+      ['outreach/community/dandiya/booth.jpg', 'Visitors talking with volunteers at a Dandiya night booth', 3 / 4],
+      ['outreach/community/dandiya/group.jpg', 'SlipStream members and volunteers gathered behind the Tiranga table', 4 / 3],
+      ['outreach/community/dandiya/sticks.jpg', 'Two volunteers behind a display of colorful Dandiya sticks', 776 / 1035],
+      ['outreach/community/dandiya/team.jpg', 'Two students at a table with Dandiya sticks and refreshments', 776 / 1035],
+    ],
   },
   {
     id: 'beer-b-que',
-    name: 'Beer-B-que',
+    name: 'Beer-B-Que',
     tag: 'Community',
-    body: 'Robot demos and conversations with neighbors and local businesses.',
-    img: 'out-bbq.jpg',
+    body: 'Live robot demonstrations sparked conversations with local families and businesses. Showcasing our robot in action gave students an opportunity to explain their engineering decisions, share their experiences, and connect with the community that supports them.',
+    photos: [
+      ['outreach/community/beer-b-que/demo.jpg', 'Visitors watching a robot demonstration at Beer-B-que', 4 / 3],
+      ['outreach/community/beer-b-que/booth.jpg', 'SlipStream students beside the team banner and robot at the outdoor booth', 4 / 3],
+      ['outreach/community/beer-b-que/students.jpg', 'Three students talking under a tree at Beer-B-que', 583 / 1035],
+      ['outreach/community/out-bbq.jpg', 'Students gathered around a robot for a group photo at Beer-B-que', 1163 / 872],
+    ],
   },
 ];
 
 export const districtEvents = [
   {
-    id: 'first-day',
-    name: 'NCHS first day back',
-    tag: 'Northshore SD',
-    body: 'Welcoming students back to campus and introducing North Creek to its first FRC team.',
-    img: 'out-trifold.jpg',
-  },
-  {
-    id: 'club-fair',
-    name: 'Club Fair',
-    tag: 'Northshore SD',
-    body: 'A trifold, a table and a lot of questions. This is where many of our members first found us.',
-    img: 'out-table.jpg',
-  },
-  {
     id: 'jag-day',
-    name: 'Jag Day / Jumpstart',
+    name: 'Jag Day',
     tag: 'Northshore SD',
-    body: 'Meeting incoming Jaguars outside the Jaguar Café and showing them what FRC looks like.',
-    img: 'out-jagcafe.jpg',
+    body: 'As the school year wrapped up, SlipStream gave students a first look at the FIRST Robotics Competition (FRC). For incoming Jaguars, it was an early chance to meet the team, ask questions, and picture themselves building a robot at North Creek High School.',
+    photos: [
+      ['outreach/school/first-day/banner.jpg', 'Two students beside the SlipStream banner and NCHS robotics display', 4 / 3],
+      ['outreach/school/first-day/welcome.jpg', 'Students holding yellow balls above the robotics welcome table', 4 / 3],
+      ['outreach/school/first-day/selfie.jpg', 'SlipStream members taking a group selfie in the courtyard', 4 / 3],
+      ['outreach/school/out-trifold.jpg', 'Team members behind the NCHS FRC trifold on Jag Day', 4 / 3],
+    ],
   },
   {
-    id: 'northshore',
-    name: 'Northshore event',
+    id: 'jag-jumpstart',
+    name: 'Jag Jumpstart',
     tag: 'Northshore SD',
-    body: 'Sharing the floor with other Northshore robotics teams and their robots.',
-    img: 'out-3574.jpg',
+    body: 'Outside the Jaguar Café, our team welcomed students back to campus and introduced them to SlipStream, North Creek’s first FRC team. From designing and programming robots to managing the team’s business and creating media, we showed students how their interests could fit into robotics.',
+    photos: [
+      ['outreach/school/jag-day/team.jpg', 'SlipStream students posing beside the NCHS robotics display at Jag Jumpstart', 1553 / 1035],
+      ['outreach/school/jag-day/welcome.jpg', 'Team members talking with a visitor outside the Jaguar Café', 1553 / 1035],
+      ['outreach/school/jag-day/setup.jpg', 'Students setting up chairs beside the Jag Jumpstart table', 1553 / 1035],
+      ['outreach/school/out-jagcafe.jpg', 'SlipStream students behind the purple team banner at the Jaguar Café', 4 / 3],
+    ],
   },
 ];

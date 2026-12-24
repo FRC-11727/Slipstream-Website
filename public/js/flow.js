@@ -7,7 +7,7 @@
    potential flow around a cylinder, psi = y * (1 - R^2 / r^2).              */
 (function () {
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const PURPLE = '71,47,145', ORANGE = '245,130,32', TEAL = '16,172,206', INK = '22,12,56';
+  const PURPLE = '36,0,153', ORANGE = '255,102,0', TEAL = '0,201,219', INK = '22,12,56';
 
   function lift(dx, y0, R) {
     // Height of the streamline that sits at y0 far upstream, at horizontal offset dx.

@@ -49,7 +49,7 @@ ${pageHero({
   </div>
 </section>
 
-<section class="sec sec--mist">
+<section class="sec">
   <div class="wrap split">
     <div>
       ${sectionHead({ no: '02', label: 'How we work', title: 'Lift as we climb' })}
@@ -59,7 +59,7 @@ ${pageHero({
       <div class="row" data-reveal>${btn('Join as a student', 'join.html')}${btn('Join as a mentor', 'join.html#mentors', { kind: 'line' })}</div>
     </div>
     <figure class="frame" data-reveal="clip">
-      <img src="img/photos/coaches.png" alt="Two SlipStream coaches standing at the front of a classroom" loading="lazy">
+      <img src="img/photos/team/coaches.png" alt="Two SlipStream coaches standing at the front of a classroom" loading="lazy">
       <figcaption>SlipStream coaches</figcaption>
     </figure>
   </div>

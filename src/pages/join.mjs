@@ -21,13 +21,13 @@ ${pageHero({
       </div>
     </div>
     <figure class="frame" data-reveal="clip">
-      <img src="img/photos/out-jagcafe.jpg" alt="SlipStream students at a recruiting table with a team banner" loading="lazy">
+      <img src="img/photos/outreach/school/out-jagcafe.jpg" alt="SlipStream students at a recruiting table with a team banner" loading="lazy">
       <figcaption>Find us at school events</figcaption>
     </figure>
   </div>
 </section>
 
-<section class="sec sec--mist" id="how">
+<section class="sec" id="how">
   <div class="wrap">
     ${sectionHead({ no: '02', label: 'How joining works', title: 'Three steps to the grid' })}
     <ol class="steps steps--3">
@@ -41,7 +41,7 @@ ${pageHero({
 <section class="sec" id="meetings">
   <div class="wrap split split--flip">
     <figure class="frame" data-reveal="clip">
-      <img src="img/photos/out-meeting.jpg" alt="A full room of students at a SlipStream meeting" loading="lazy">
+      <img src="img/photos/team/out-meeting.jpg" alt="A full room of students at a SlipStream meeting" loading="lazy">
       <figcaption>A full room at North Creek</figcaption>
     </figure>
     <div>
@@ -70,7 +70,7 @@ ${pageHero({
       </div>
     </div>
     <figure class="frame frame--light" data-reveal="clip">
-      <img src="img/photos/bp-pit-3.jpg" alt="A mentor and students checking over the robot in the pit" loading="lazy">
+      <img src="img/photos/events/block-party/bp-pit-3.jpg" alt="A mentor and students checking over the robot in the pit" loading="lazy">
       <figcaption>Mentors in the pit at Block Party</figcaption>
     </figure>
   </div>

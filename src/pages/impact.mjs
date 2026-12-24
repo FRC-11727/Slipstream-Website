@@ -1,89 +1,59 @@
 import { communityEvents, districtEvents } from '../data.mjs';
-import { btn, pageHero, sectionHead } from '../layout.mjs';
+import { impactHero, photoGrid } from '../impact.mjs';
+import { sectionHead } from '../layout.mjs';
 
-const rows = (list) =>
-  list
-    .map(
-      (e, i) => `<article class="irow${i % 2 ? ' irow--flip' : ''}" id="${e.id}">
-      <div class="irow__img" data-reveal="clip">${
-        e.img ? `<img src="img/photos/${e.img}" alt="SlipStream at ${e.name}" loading="lazy">` : `<div class="ecard__blank" aria-hidden="true"><span>Photos coming soon</span></div>`
-      }</div>
-      <div class="irow__txt" data-reveal>
-        <p class="tag">${e.tag}</p>
-        <h3>${e.name}</h3>
-        <p>${e.body}</p>
-      </div>
-    </article>`
-    )
-    .join('');
+const fllPhotos = [
+  ['mentorship/fll/fll-3.jpg', 'SlipStream mentors and FLL students running LEGO robot missions on the competition mat'],
+  ['mentorship/fll/fll-1.jpg', 'SlipStream mentor helping a young FLL student code a LEGO robot on a tablet beside the competition mat'],
+  ['mentorship/fll/fll-2.jpg', 'SlipStream mentor guiding FLL students as they research their innovation project at a computer'],
+  ['mentorship/fll/fll-4.jpg', 'FLL innovation project trifold board on pollution and stopping poaching'],
+];
+
+const cadPhotos = [
+  ['mentorship/cad-workshop/cad-1.jpg', 'Four SlipStream presenters beside the CAD workshop displays', 3 / 2],
+  ['mentorship/cad-workshop/cad-3.jpg', 'Students working on laptops during the CAD workshop', 3 / 2],
+  ['mentorship/cad-workshop/cad-4.jpg', 'Two monitors showing the SlipStream CAD workshop title slide', 3 / 2],
+  ['mentorship/cad-workshop/cad-2.jpg', 'A 3D printer bed with a small container and printed parts', 4 / 3],
+];
 
 const body = `
-${pageHero({
-  sector: 'Impact',
-  title: 'Impact',
-  lead: 'We create momentum that extends beyond robotics into our local community',
-})}
+${impactHero('Mentorship', 'Helping younger students learn to code, design, build, and present')}
 
-<section class="sec">
-  <div class="wrap narrow-wrap">
-    <p class="lede" data-reveal>A slipstream only works if someone is close enough to use it. So we show up: at community events around Bothell, and at our own school and district, with a robot, a trifold and time to answer questions.</p>
-    <nav class="pills" data-reveal aria-label="Sections on this page">
-      <a href="#community">Community events</a><a href="#nsd">NSD events</a><a href="#scouting">Scouting app</a>
-    </nav>
-  </div>
-</section>
-
-<section class="sec sec--mist" id="community">
-  <div class="wrap">
-    ${sectionHead({ no: '01', label: 'Community events', title: 'Out in Bothell' })}
-    <div class="irows">${rows(communityEvents)}</div>
-  </div>
-</section>
-
-<section class="sec" id="nsd">
-  <div class="wrap">
-    ${sectionHead({ no: '02', label: 'Northshore School District events', title: 'At home in Northshore' })}
-    <div class="irows">${rows(districtEvents)}</div>
-  </div>
-</section>
-
-<section class="sec sec--mist" id="scouting">
+<section class="sec" id="fll-mentorship">
   <div class="wrap split">
     <div>
-      ${sectionHead({ no: '03', label: 'For other teams · In progress', title: 'A scouting app that watches the match for you' })}
-      <p class="lede" data-reveal>Because we participated in three off-season competitions, we started to understand how everything worked. One problem a few people on our team ran into was scouting.</p>
-      <p data-reveal>Manual scouting is hard. It is difficult to track each robot, and if someone misses a match, they have already missed every detail needed to scout it.</p>
-      <p data-reveal>That is why we are designing our own scouting app, where scouts can record the match or upload video of it, and the app then scouts it for them automatically. You can still scout even if you missed the match.</p>
+      ${sectionHead({ label: 'FIRST LEGO League', title: 'FLL mentorship' })}
+      <p class="lede" data-reveal>Three FIRST LEGO League teams at our local YMCA received mentorship from SlipStream as they prepared for competition. Our students guided them through their Innovation Projects, from brainstorming ideas to creating presentation boards, while helping them refine robot designs and troubleshoot code.</p>
     </div>
-    <div class="plan" data-reveal>
-      <p class="tag tag--teal">Prototype status</p>
-      <p>Our current prototype was run on the 2026 Worlds finals match. Right now it is able to mostly track all robots’ movements on the field.</p>
-      <h3>What is next</h3>
-      <ol>
-        <li>More sophisticated ways to not mix up robots.</li>
-        <li>A way for scouts to add their own views and what they saw in the match.</li>
-        <li>Make the computing possible at the competition, for teams without extra purchases.</li>
-        <li>Works without Wi-Fi.</li>
-      </ol>
-      <div class="embed embed--video">
-        <iframe src="https://drive.google.com/file/d/1pJYfwQGlBgUHWx_Qky2fMTNyTX1TJBpo/preview" title="Scouting app prototype tracking robots in a match" loading="lazy" allow="autoplay" allowfullscreen></iframe>
-      </div>
-    </div>
+    ${photoGrid(fllPhotos)}
   </div>
 </section>
 
-<section class="sec">
-  <div class="wrap center">
-    <h2 class="shead__title" data-split>Want us at your event?</h2>
-    <p class="lede narrow" data-reveal>We will bring a robot and the people who built it.</p>
-    <div class="row" data-reveal>${btn('Contact us', 'contact.html')}</div>
+<section class="sec" id="cad-workshop">
+  <div class="wrap split">
+    <div>
+      ${sectionHead({ label: 'Computer-aided design', title: 'CAD workshop' })}
+      <p class="lede" data-reveal>Our Design team introduced students in grades 4–8 to 3D modeling using Onshape. Through live demonstrations and one-on-one guidance, each student created their own 3D dog model and explored original ideas in an engineering design packet. For many, it was their first experience turning an idea into a digital design.</p>
+    </div>
+    ${photoGrid(cadPhotos)}
   </div>
 </section>
 `;
 
 export default {
-  title: 'Impact',
-  description:
-    'Community and Northshore School District outreach by FRC Team 11727 SlipStream, plus the open scouting app we are building for other teams.',
+  title: 'Mentorship',
+  description: 'SlipStream mentors FIRST LEGO League teams and teaches younger students 3D design through hands-on CAD workshops.',
+  // Keep bookmarks to sections that moved off the original Impact page.
+  head: `<script>
+    function redirectImpactSection() {
+      if (location.hash === '#scouting') location.replace('scouting-app.html#scouting');
+      if (${JSON.stringify(['#community', ...communityEvents.map((e) => '#' + e.id)])}.includes(location.hash))
+        location.replace('community.html' + location.hash);
+      if (${JSON.stringify(['#nsd', ...districtEvents.map((e) => '#' + e.id)])}.includes(location.hash))
+        location.replace('school-events.html' + location.hash);
+    }
+    addEventListener('hashchange', redirectImpactSection);
+    redirectImpactSection();
+  </script>`,
   body,
 };

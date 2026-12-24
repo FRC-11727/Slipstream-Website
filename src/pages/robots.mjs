@@ -11,7 +11,7 @@ ${pageHero({
   lead: 'One finished, one on the bench, and a rookie-season robot that does not exist yet',
 })}
 
-<section class="sec sec--mist" id="venturi">
+<section class="sec" id="venturi">
   <div class="wrap">
     ${sectionHead({ no: '01', label: '2026 off-season · Used at PNW Block Party', title: 'Meet Venturi' })}
     <div class="split">
@@ -27,7 +27,7 @@ ${pageHero({
         <p data-reveal>Venturi started as a standard kitbot. Then we made it our own. We replaced the drivetrain's CIM motors with NEO 1.1s, which are lighter and more powerful. We moved the intake and launcher to a NEO Vortex for more speed. Finally, we added a foldable, retractable net on top so fuel stays in the robot at high speed.</p>
       </div>
       <div class="stack">
-        <figure class="frame" data-reveal="clip"><img src="img/photos/venturi-2.jpg" alt="Venturi with red bumpers, lit up outdoors" loading="lazy"><figcaption>Venturi</figcaption></figure>
+        <figure class="frame" data-reveal="clip"><img src="img/photos/robots/venturi/venturi-2.jpg" alt="Venturi with red bumpers, lit up outdoors" loading="lazy"><figcaption>Venturi</figcaption></figure>
       </div>
     </div>
 
@@ -53,9 +53,9 @@ ${pageHero({
 
     <div class="gallery gallery--3" data-gallery>
       ${[
-        ['venturi-1.jpg', 'Top-down view of Venturi showing wiring and hopper'],
-        ['venturi-3.jpg', 'Venturi on grass with its net up'],
-        ['bp-pit-2.jpg', 'Venturi being carried at PNW Block Party'],
+        ['robots/venturi/venturi-1.jpg', 'Top-down view of Venturi showing wiring and hopper'],
+        ['robots/venturi/venturi-3.jpg', 'Venturi on grass with its net up'],
+        ['events/block-party/bp-pit-2.jpg', 'Venturi being carried at PNW Block Party'],
       ]
         .map(
           ([f, alt], i) =>
@@ -70,7 +70,7 @@ ${pageHero({
   <div class="wrap">
     ${sectionHead({ no: '02', label: '2026 off-season · In progress', title: 'Swerve Drive' })}
     <div class="split split--flip">
-      <figure class="frame" data-reveal="clip"><img src="img/photos/swervie-2.jpg" alt="A square swerve drive chassis with four modules on the workshop floor" loading="lazy"><figcaption>Four modules, one frame</figcaption></figure>
+      <figure class="frame" data-reveal="clip"><img src="img/photos/robots/swervie/swerve-wiring.jpg" alt="Swerve Drive chassis with four corner modules and exposed wiring across the frame" loading="lazy"><figcaption>Four modules, one frame</figcaption></figure>
       <div>
         <p class="lede" data-reveal>Our first swerve drivetrain.</p>
         <p data-reveal>We assembled the swerve modules, cut tubes, and gathered everything except the motors needed for swerve, including a Pigeon 2.0, CANivore and CANcoders.</p>
@@ -86,7 +86,7 @@ ${pageHero({
       </div>
     </div>
     <div class="gallery gallery--3" data-gallery>
-      ${['swervie-1.jpg', 'swervie-3.jpg', 'swervie-4.jpg']
+      ${['robots/swervie/swervie-1.jpg', 'robots/swervie/swervie-3.jpg', 'robots/swervie/swervie-4.jpg']
         .map(
           (f, i) =>
             `<button type="button" class="gallery__item" data-reveal="clip" style="--d:${i * 0.05}s" data-full="img/photos/${f}"><img src="img/photos/${f}" alt="Swerve Drive chassis during assembly" loading="lazy"></button>`

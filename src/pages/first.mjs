@@ -21,7 +21,7 @@ ${pageHero({
   </div>
 </section>
 
-<section class="sec sec--mist" id="frc">
+<section class="sec" id="frc">
   <div class="wrap">
     ${sectionHead({ no: '02', label: 'FIRST Robotics Competition', title: 'The ultimate sport for the mind' })}
     <p class="lede narrow" data-reveal>Far more than just a robot-building contest, the <i>FIRST</i> Robotics Competition challenges teams to operate like real-world tech start-ups under tight deadlines and limited resources.</p>
