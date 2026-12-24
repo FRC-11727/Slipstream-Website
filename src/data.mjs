@@ -34,18 +34,58 @@ export const links = {
   mapEmbed:
     'https://maps-api-ssl.google.com/maps?hl=en-US&ll=47.824257,-122.182776&output=embed&q=47.824395,-122.182788&z=16',
   firstInspires: 'https://www.firstinspires.org/robotics/frc',
+  github: 'https://github.com/orgs/FRC-11727/repositories',
   // Not published yet — fill these in and the "Coming soon" tags disappear.
   store: null,
-  github: null,
   technicalBinder: null,
   onePager: null,
   handbook: null,
+  safetyGuidelines: null,
   bumperLearnings: null,
-  brandManualPdf: null,
   revWishlist: null,
   mentorForm: null,
   newsletter: null,
 };
+
+// Resource rows: title, description, URL (null for Coming soon), and true for internal links.
+export const resourceCategories = [
+  {
+    title: 'On the Grid',
+    subtitle: 'Discover FIRST & SlipStream',
+    items: [
+      ['What is FIRST', 'The program behind it all.', 'first.html', true],
+      ['FIRST Robotics Competition', 'firstinspires.org', links.firstInspires],
+      ['One-pager', 'The team on a single sheet', links.onePager],
+    ],
+  },
+  {
+    title: 'Team Essentials',
+    subtitle: 'Guidelines & policies',
+    items: [
+      ['Handbook', 'How the team runs, for students and parents', links.handbook],
+      ['Safety guidelines', 'How to stay safe in the shop and at competitions', links.safetyGuidelines],
+      ['Brand guidelines', 'The SlipStream Signature', 'brand.html', true],
+    ],
+  },
+  {
+    title: 'Behind the Build',
+    subtitle: 'Engineering & knowledge sharing',
+    items: [
+      ['GitHub', 'Robot code and the scouting app', links.github],
+      ['Technical binder', 'Design decisions, season by season', links.technicalBinder],
+      ['Learnings: Bumpers', 'What we figured out building our first set', links.bumperLearnings],
+    ],
+  },
+  {
+    title: 'Fuel Our Journey',
+    subtitle: 'Sponsorship & support',
+    items: [
+      ['Sponsorship packet', 'Tiers, benefits and how to give', 'sponsor-us.html#packet', true],
+      ['Amazon wishlist', 'Send a tool or part directly', links.amazonWishlist],
+      ['WCP wishlist', 'West Coast Products parts, with reasons', links.wcpWishlist],
+    ],
+  },
+];
 
 // Sponsor tiers, top of the grid first. `logo` is a file in public/img/sponsors/.
 export const tiers = [

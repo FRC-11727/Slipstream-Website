@@ -4,7 +4,7 @@ import { heroHTML } from '../hero.mjs';
 
 const stats = [
   { n: 3, label: 'Off-season events', note: 'Bordie Blast, Girls Gen and PNW Block Party', href: 'events.html' },
-  { n: 9, label: 'Outreach events', note: 'In the community and across Northshore School District', href: 'impact.html' },
+  { n: 9, label: 'Outreach events', note: 'In the community and across Northshore School District', href: 'community.html' },
   team.students
     ? { n: team.students, label: 'Students', note: 'Across six subteams', href: 'team.html' }
     : { n: 3, label: 'Weeks to build robot one', note: 'Venturi, from kitbot to competition', href: 'robots.html#venturi' },
@@ -53,7 +53,7 @@ ${valuesSection}
     </div>
     <div class="tl" data-tl style="--n:${progress.length}">
       <div class="tl__rail">
-        <div class="tl__line" aria-hidden="true"><i></i><img src="img/brand/s-orange.png" alt=""></div>
+        <div class="tl__line" aria-hidden="true"><i></i><img src="img/brand/logo-white.png" alt=""></div>
         <ol class="tl__nodes">
           ${progress
             .map(

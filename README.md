@@ -11,3 +11,4 @@
 7. [Golden rules](docs/golden-rules.md)
 8. [When something goes wrong](docs/troubleshooting.md)
 9. [Glossary](docs/glossary.md)
+10. [SlipStream brand manual (PDF, November 30, 2026)](docs/brand-manual.pdf)

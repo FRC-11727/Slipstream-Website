@@ -74,6 +74,25 @@ const nav = [
     ],
   },
   {
+    label: 'Impact',
+    href: 'impact.html',
+    items: [
+      ['Mentorship', 'impact.html', 'Helping young minds thrive'],
+      ['Community', 'community.html', 'Robot demos and local events'],
+      ['School events', 'school-events.html', 'North Creek and Northshore'],
+      ['Scouting app', 'scouting-app.html', 'Match analysis for robotics teams'],
+    ],
+  },
+  {
+    label: 'Resources',
+    href: 'resources.html',
+    items: [
+      ['What is FIRST', 'first.html', 'The sport for the mind'],
+      ['Brand guidelines', 'brand.html', 'The SlipStream Signature'],
+      ['Documentation', 'resources.html', 'Team guides, engineering and support'],
+    ],
+  },
+  {
     label: 'Sponsors',
     href: 'sponsors.html',
     items: [
@@ -82,16 +101,6 @@ const nav = [
       ['Donate', links.donate, 'Give Lively', true],
       ['Amazon wishlist', links.amazonWishlist, 'Send a part directly', true],
       ['Team store', 'sponsor-us.html#store', 'Coming soon'],
-    ],
-  },
-  { label: 'Impact', href: 'impact.html' },
-  {
-    label: 'Resources',
-    href: 'resources.html',
-    items: [
-      ['Documentation', 'resources.html', 'Binder, handbook, links'],
-      ['Brand guidelines', 'brand.html', 'Logo, color and type'],
-      ['What is FIRST', 'first.html', 'The sport for the mind'],
     ],
   },
   { label: 'Join us', href: 'join.html' },
@@ -238,7 +247,7 @@ export function page({ slug, title, description, body, home = false, head = '', 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(full)}</title>
 <meta name="description" content="${esc(description)}">
-<meta name="theme-color" content="#472F91">
+<meta name="theme-color" content="#240099">
 <meta property="og:title" content="${esc(full)}">
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:image" content="img/photos/team-blockparty.jpg">
@@ -252,7 +261,7 @@ export function page({ slug, title, description, body, home = false, head = '', 
 ${head}<script>document.documentElement.classList.add('js');try{if(!sessionStorage.getItem('ss-intro'))document.documentElement.classList.add('intro')}catch(e){}</script>
 </head>
 <body class="${home ? 'is-home' : 'is-inner'}${bodyClass ? ' ' + bodyClass : ''}" data-page="${slug}">
-${home ? `<div class="intro-screen" aria-hidden="true"><div class="intro-screen__mark"><img src="img/brand/mark-color-light.png" width="900" height="430" alt=""><i></i><i></i><i></i></div></div>` : ''}
+${home ? `<div class="intro-screen" aria-hidden="true"><div class="intro-screen__mark"><img src="img/brand/logo-color-light.png" width="1200" height="658" alt=""><i></i><i></i><i></i></div></div>` : ''}
 ${header(slug + '.html')}
 <main id="main">
 ${body}
