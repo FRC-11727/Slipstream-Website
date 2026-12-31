@@ -29,7 +29,7 @@ export const links = {
   sponsorPacket: 'https://drive.google.com/file/d/13o-xQXF21oH17XPGinWAuE5w_L2Dgu02/view',
   sponsorPacketEmbed: 'https://drive.google.com/file/d/13o-xQXF21oH17XPGinWAuE5w_L2Dgu02/preview',
   interestForm:
-    'https://docs.google.com/forms/d/e/1FAIpQLSfpvO0bJdvFs4PXpzPSsvHEHm8G5hB0BDRWJk6okAG4ckK6og/viewform',
+    'https://docs.google.com/forms/d/e/1FAIpQLSetPTdANOBZI6rrCTVVITGx_joVaB3Zt0FshITG4Laj8aOnLg/viewform',
   map: 'https://www.google.com/maps/search/?api=1&query=North+Creek+High+School+Bothell+WA',
   mapEmbed:
     'https://maps-api-ssl.google.com/maps?hl=en-US&ll=47.824257,-122.182776&output=embed&q=47.824395,-122.182788&z=16',
@@ -40,8 +40,9 @@ export const links = {
   technicalBinder: null,
   onePager: null,
   handbook: null,
-  safetyGuidelines: null,
-  bumperLearnings: null,
+  safetyGuidelines: 'https://drive.google.com/file/d/1zrTei-tvNTQzc8g_t3B9qpjA6M_pj50U/view',
+  bumperLearnings: 'https://drive.google.com/file/d/1YEmBzSVNe5-KEFTihbzvVbs0rJn6z8RD/view',
+  robotCart: 'https://drive.google.com/file/d/1MEPMri-2mk2pm2kIiR3FwYhCpnMQoouB/view',
   revWishlist: null,
   mentorForm: null,
   newsletter: null,
@@ -55,6 +56,7 @@ export const resourceCategories = [
     items: [
       ['What is FIRST', 'The program behind it all.', 'first.html', true],
       ['FIRST Robotics Competition', 'firstinspires.org', links.firstInspires],
+      ['About SlipStream', 'Who we are and where we are headed', 'about.html', true],
       ['One-pager', 'The team on a single sheet', links.onePager],
     ],
   },
@@ -65,6 +67,7 @@ export const resourceCategories = [
       ['Handbook', 'How the team runs, for students and parents', links.handbook],
       ['Safety guidelines', 'How to stay safe in the shop and at competitions', links.safetyGuidelines],
       ['Brand guidelines', 'The SlipStream Signature', 'brand.html', true],
+      ['Join the team', 'How to sign up, no experience needed', 'join.html', true],
     ],
   },
   {
@@ -72,8 +75,9 @@ export const resourceCategories = [
     subtitle: 'Engineering & knowledge sharing',
     items: [
       ['GitHub', 'Robot code and the scouting app', links.github],
-      ['Technical binder', 'Design decisions, season by season', links.technicalBinder],
       ['Learnings: Bumpers', 'What we figured out building our first set', links.bumperLearnings],
+      ['Robot cart', 'Our modular cart design on a platform truck', links.robotCart],
+      ['Technical binder', 'Design decisions, season by season', links.technicalBinder],
     ],
   },
   {
@@ -81,8 +85,9 @@ export const resourceCategories = [
     subtitle: 'Sponsorship & support',
     items: [
       ['Sponsorship packet', 'Tiers, benefits and how to give', 'sponsor-us.html#packet', true],
-      ['Amazon wishlist', 'Send a tool or part directly', links.amazonWishlist],
       ['WCP wishlist', 'West Coast Products parts, with reasons', links.wcpWishlist],
+      ['REV wishlist', 'REV Robotics parts for the shop', links.revWishlist],
+      ['Amazon wishlist', 'Send a tool or part directly', links.amazonWishlist],
     ],
   },
 ];
