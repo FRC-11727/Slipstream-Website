@@ -38,8 +38,8 @@ export const links = {
   // Not published yet — fill these in and the "Coming soon" tags disappear.
   store: null,
   technicalBinder: null,
-  onePager: null,
-  handbook: null,
+  onePager: 'https://drive.google.com/file/d/1gedxQqLnWprqFqKd2A-Jis_c95AonJVC/view',
+  handbook: 'https://drive.google.com/file/d/1frbFVXzaOs10dDiM32wCvWIXYSBxWp7o/view',
   safetyGuidelines: 'https://drive.google.com/file/d/1zrTei-tvNTQzc8g_t3B9qpjA6M_pj50U/view',
   bumperLearnings: 'https://drive.google.com/file/d/1YEmBzSVNe5-KEFTihbzvVbs0rJn6z8RD/view',
   robotCart: 'https://drive.google.com/file/d/1MEPMri-2mk2pm2kIiR3FwYhCpnMQoouB/view',
